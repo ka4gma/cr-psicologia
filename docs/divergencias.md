@@ -35,3 +35,20 @@ Fonte: https://www.carolinaramospsi.com (Wix). Dados brutos em `_audit/` (HTML, 
 - **Formulário:** o original tinha um formulário Wix sem destino conhecido. O novo abre o WhatsApp com a mensagem pronta.
 - **Numeração das listas:** o artigo "10 formas para diminuir a ansiedade" foi formatado como lista numerada; o original usava parágrafos.
 - **Hashtags:** mantidas como no original (sem espaços entre palavras).
+
+## Respostas do formulário da cliente (2026-12-03)
+Fonte: formulário BRIFIENG, 1 resposta.
+
+**Aplicado:**
+- Endereço confirmado: Av. Washington Soares, 909, Sala 65G, Bloco C, Shopping Salinas (divergência "Sala 20" encerrada).
+- Serviços: psicoterapia individual para criança, adolescente e adulto (online e presencial) e avaliação neuropsicológica. "Idosos" saiu dos textos (a cliente não listou).
+- Formação: especialista em Neuropsicologia (UNIFOR) e especialista em TCC (CTC VEDA, todas as idades). O rótulo "TCC na infância e adolescência" foi removido dos textos de formação e das descrições.
+- Botões de WhatsApp (já existia) e de Instagram (novo: flutuante, faixa final e contato).
+- Redesign aprovado ("pode ser o mesmo").
+
+**Pendente com a cliente:**
+- Qual informação da prévia está errada (ela respondeu apenas "Não"). Quais além de TCC, neuropsicologia, serviços e endereço?
+- Nova foto (a atual tem 313×399 px). Opção marcada em "tem fotos": não há texto, confirmar se vai enviar.
+- Novas entrevistas para a página Entrevistas (veículo, título, data e link).
+- Avaliação neuropsicológica: texto de apresentação (público, etapas, duração) para substituir o texto mínimo atual.
+- Formulário de contato: ela pediu só botões de WhatsApp e Instagram; o formulário atual continua na página Contato, decidir se remove.

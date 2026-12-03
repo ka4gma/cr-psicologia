@@ -10,7 +10,7 @@ export function home() {
     <div>
       <!-- Título do mockup do briefing, aprovado pelo usuário -->
       <h1 id="h-hero">Um espaço de acolhimento para crescer, <span style="white-space:nowrap">compreender e</span> <span class="scr">florescer.</span></h1>
-      <p class="sub">Psicoterapia com escuta e cuidado, para crianças, adolescentes e famílias. Presencial em Fortaleza e online.</p>
+      <p class="sub">Psicoterapia com escuta e cuidado, para crianças, adolescentes e adultos. Presencial em Fortaleza e online.</p>
       <div class="acts">
         ${btnWa('fio', 'Falar pelo WhatsApp')}
         <a class="link crp" href="/sobre-mim/">Conheça meu trabalho</a>
@@ -30,7 +30,7 @@ export function home() {
   <div class="wrap grid">
     <div>
       <h2 id="h-sobre">Formação e experiência clínica</h2>
-      <p class="lead">Psicóloga graduada pela Universidade de Fortaleza (UNIFOR), com pós-graduações em Psicomotricidade Relacional e em Terapia Cognitivo-Comportamental na Infância e Adolescência, e especialização em Autismo.</p>
+      <p class="lead">Psicóloga graduada pela Universidade de Fortaleza (UNIFOR), especialista em Neuropsicologia (UNIFOR) e em Terapia Cognitivo-Comportamental (CTC VEDA), com pós-graduação em Psicomotricidade Relacional e especialização em Autismo.</p>
       ${btnWa('verde', 'Conversar pelo WhatsApp')}
       <div class="exp-bloco">
         <h3>Experiência</h3>
@@ -49,7 +49,7 @@ export function home() {
   <div class="wrap">
     <div class="topo">
       <h2 id="h-atuacao">Cuidado que respeita cada história</h2>
-      <p>Atendimento a crianças, adolescentes, adultos e idosos, presencial e online.</p>
+      <p>Atendimento a crianças, adolescentes e adultos, presencial e online.</p>
     </div>
     ${areasRows()}
     ${experienciaClinica()}
@@ -90,7 +90,7 @@ ${ctaBand()}
 `;
   return page({
     title: 'CR Psicologia e Saúde | Psicóloga Carolina Ramos em Fortaleza',
-    desc: 'Psicóloga Carolina Ramos (CRP 11/09406), Fortaleza – CE. Terapia Cognitivo-Comportamental, psicologia na infância e adolescência, autismo e terapia ABA, psicomotricidade relacional. Atendimento presencial e online.',
+    desc: 'Psicóloga Carolina Ramos (CRP 11/09406), Fortaleza – CE. Neuropsicologia, Terapia Cognitivo-Comportamental, psicologia na infância e adolescência, autismo e terapia ABA, psicomotricidade relacional. Atendimento presencial e online.',
     path: '/',
     body,
     lb: true,

@@ -21,6 +21,7 @@ export const mapsEmbed = `https://www.google.com/maps?q=${encodeURIComponent(sit
 /** Ícones desenhados em traço único (24x24, stroke currentColor). */
 export const icons = {
   wa: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.2-4.1A8 8 0 1 1 8.3 19z"/><path d="M9 9.2c.3 2.3 2.6 4.6 5 5.4l1.3-1.3-1.9-1-1 .6c-.8-.4-1.6-1.2-2-2l.6-1-1-1.9z"/></svg>',
+  ig: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>',
   arrow: '<svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>',
   ext: '<svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>',
   back: '<svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg>',
@@ -34,6 +35,10 @@ export function btn({ href, label, variant = 'fio', wa = false, ext = false, ext
   const attrs = wa || ext ? external : '';
   return `<a class="btn btn-${variant}" href="${esc(href)}" ${attrs} ${extra}>${wa ? icons.wa : ''}${esc(label)}${wa || ext ? novaAba : ''}</a>`;
 }
+
+/** Botão do Instagram da Carolina. */
+export const btnIg = (variant = 'contorno', label = 'Instagram') =>
+  `<a class="btn btn-${variant}" href="${esc(site.social.instagram)}" ${external}>${icons.ig}${esc(label)}${novaAba}</a>`;
 
 export const btnWa = (variant = 'fio', label = 'Falar pelo WhatsApp', text) =>
   btn({ href: waUrl(text), label, variant, wa: true });

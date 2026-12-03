@@ -1,4 +1,4 @@
-import { site, esc, external, waUrl, mapsUrl, mapsEmbed, icons, btnWa } from '../components/ui.js';
+import { site, esc, external, waUrl, mapsUrl, mapsEmbed, icons, btnWa, btnIg } from '../components/ui.js';
 import { page } from '../components/layout.js';
 import { pageHero, orgSchema } from '../components/sections.js';
 
@@ -14,11 +14,11 @@ ${pageHero({ title: 'Contato', lead: 'Atendemos online. Marque sua consulta.', c
       <dl>
         <div><dt>WhatsApp</dt><dd><a href="${waUrl()}" ${external}>${esc(site.phoneDisplay)}</a></dd></div>
         <div><dt>E-mail</dt><dd><a href="mailto:${site.email}">${esc(site.email)}</a></dd></div>
-        <div><dt>Endereço</dt><dd>${esc(a.street)}, ${esc(a.room)}<br>${esc(a.district)} – ${esc(a.city)} – ${esc(a.stateName)}</dd></div>
+        <div><dt>Endereço</dt><dd>${esc(a.street)}, ${esc(a.room)}<br>${esc(a.building)} · ${esc(a.district)} – ${esc(a.city)} – ${esc(a.stateName)}</dd></div>
         <div><dt>Atendimento</dt><dd>Presencial no consultório e online.</dd></div>
         <div><dt>Redes</dt><dd><a href="${site.social.instagram}" ${external}>Instagram ${esc(site.social.instagramHandle)}</a><br><a href="${site.social.facebook}" ${external}>Facebook</a></dd></div>
       </dl>
-      <div class="acts">${btnWa('verde', 'Chamar no WhatsApp')}</div>
+      <div class="acts">${btnWa('verde', 'Chamar no WhatsApp')} ${btnIg('contorno', 'Ver o Instagram')}</div>
     </div>
 
     <form class="form-wa" id="form-contato" novalidate>
@@ -45,7 +45,7 @@ ${pageHero({ title: 'Contato', lead: 'Atendemos online. Marque sua consulta.', c
 <section class="mapa sec salvia" aria-labelledby="h-mapa">
   <div class="wrap">
     <h2 id="h-mapa">Como chegar</h2>
-    <p class="lead">${esc(a.street)}, ${esc(a.room)}, ${esc(a.district)}, ${esc(a.city)}.</p>
+    <p class="lead">${esc(a.street)}, ${esc(a.room)}, ${esc(a.building)}, ${esc(a.district)}, ${esc(a.city)}.</p>
     <div class="mapa-box">
       <iframe title="Mapa com a localização do consultório" src="${mapsEmbed}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
     </div>

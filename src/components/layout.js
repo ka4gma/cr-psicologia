@@ -55,12 +55,13 @@ export function footer() {
       </div>
       <div>
         <h3>Endereço</h3>
-        <address>${esc(a.street)}<br>${esc(a.room)} · ${esc(a.district)}<br>${esc(a.city)} – ${esc(a.stateName)}<br><a class="sub-link" href="${mapsUrl}" ${external}>Ver no mapa</a></address>
+        <address>${esc(a.street)}<br>${esc(a.room)}<br>${esc(a.building)} · ${esc(a.district)}<br>${esc(a.city)} – ${esc(a.stateName)}<br><a class="sub-link" href="${mapsUrl}" ${external}>Ver no mapa</a></address>
       </div>
     </div>
     <div class="legal"><span>© ${new Date().getFullYear()} ${esc(site.name)}. Todos os direitos reservados.</span><span>Atendimento presencial e online</span></div>
   </div>
 </footer>
+<a class="ig" href="${site.social.instagram}" ${external} aria-label="Instagram ${esc(site.social.instagramHandle)} (abre em nova aba)">${icons.ig}</a>
 <a class="wa" href="${waUrl()}" ${external} aria-label="Conversar pelo WhatsApp">${icons.wa}</a>`;
 }
 

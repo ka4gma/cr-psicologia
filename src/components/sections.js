@@ -1,5 +1,5 @@
 // Seções reutilizáveis (usadas na Home e nas páginas internas).
-import { site, content, posts, esc, icons, external, novaAba, waUrl, waAbout, btn, btnWa, print, formatDate } from './ui.js';
+import { site, content, posts, esc, icons, external, novaAba, waUrl, waAbout, btn, btnWa, btnIg, print, formatDate } from './ui.js';
 
 /** Faixa de abertura das páginas internas: pano verde, título e trança. */
 export function pageHero({ title, lead = '', crumbs = [] }) {
@@ -83,6 +83,7 @@ export function ctaBand({ title = 'Atendemos online. Marque sua consulta.', text
     </div>
     <div class="acts">
       ${btn({ href: waUrl(msg), label: `WhatsApp ${site.phoneDisplay}`, variant: 'verde', wa: true })}
+      ${btnIg('contorno', 'Instagram')}
       <a class="mail link" href="mailto:${site.email}">${esc(site.email)}</a>
     </div>
   </div>
@@ -129,7 +130,7 @@ export function orgSchema() {
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
     name: site.name,
-    description: 'Psicóloga clínica em Fortaleza: Terapia Cognitivo-Comportamental, infância e adolescência, autismo e terapia ABA, psicomotricidade relacional.',
+    description: 'Psicóloga clínica em Fortaleza: Neuropsicologia, Terapia Cognitivo-Comportamental, infância e adolescência, autismo e terapia ABA, psicomotricidade relacional.',
     url: site.siteUrl,
     telephone: '+' + site.whatsappNumber,
     email: site.email,

@@ -43,7 +43,7 @@ As URLs originais foram preservadas: `/sobre-mim/`, `/fotos/`, `/psicologia-infa
 
 Lista completa em `docs/divergencias.md`. Resumo:
 
-1. Confirmar o endereço: o site diz Sala 65G no texto e Sala 20 nos metadados.
+1. Confirmar com a cliente a informação da prévia que ainda está errada (ver docs/divergencias.md).
 2. Foto da Carolina em alta resolução: a única do site tem 313×399 px.
 3. As duas imagens de TV da página Entrevistas não têm legenda nem link no site original; ficaram de fora.
 4. O artigo "Feliz 2021!" não tem texto no site original (só a descrição).

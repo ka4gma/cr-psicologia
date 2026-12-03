@@ -10,12 +10,13 @@
   "email": "carolinaramospsi@gmail.com",
   "address": {
     "street": "Av. Washington Soares, 909",
-    "room": "Sala 65G",
+    "room": "Sala 65G, Bloco C",
+    "building": "Shopping Salinas",
     "district": "Edson Queiroz",
     "city": "Fortaleza",
     "state": "CE",
     "stateName": "Ceará",
-    "mapsQuery": "Av. Washington Soares, 909, Fortaleza, CE"
+    "mapsQuery": "Shopping Salinas, Av. Washington Soares, 909, Fortaleza, CE"
   },
   "social": {
     "instagram": "https://www.instagram.com/carolinaramosneuropsi/",

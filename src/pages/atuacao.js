@@ -5,7 +5,7 @@ import { pageHero, areasRows, experienciaClinica, ctaBand } from '../components/
 export function atuacao() {
   const exp = (area) => esc(content.experiencia.find((e) => e.area === area).texto);
   const body = `
-${pageHero({ title: 'Áreas de atuação', lead: 'Atendimento a crianças, adolescentes, adultos e idosos, presencial e online.', crumbs: [{ label: 'Atuação' }] })}
+${pageHero({ title: 'Áreas de atuação', lead: 'Atendimento a crianças, adolescentes e adultos, presencial e online.', crumbs: [{ label: 'Atuação' }] })}
 
 <section class="atuacao atuacao-detalhe sec salvia" aria-label="Áreas de atuação">
   <div class="wrap">
@@ -33,7 +33,7 @@ ${ctaBand()}
 `;
   return page({
     title: 'Áreas de atuação',
-    desc: 'Infância e adolescência, autismo e terapia ABA, orientação de pais, psicomotricidade relacional e grupos. Atendimento presencial em Fortaleza e online.',
+    desc: 'Psicoterapia para crianças, adolescentes e adultos, avaliação neuropsicológica, autismo e terapia ABA, orientação de pais, psicomotricidade relacional e grupos. Atendimento presencial em Fortaleza e online.',
     path: '/atuacao/',
     body,
   });

@@ -25,7 +25,7 @@ ${ctaBand({ title: 'Quer conhecer o consultório?', text: 'Fale com a Carolina p
 `;
   return page({
     title: 'Fotos do consultório',
-    desc: 'Fotos do ambiente e do espaço destinado à psicoterapia de crianças, adolescentes, adultos e idosos, na Av. Washington Soares, em Fortaleza.',
+    desc: 'Fotos do ambiente e do espaço destinado à psicoterapia de crianças, adolescentes e adultos, na Av. Washington Soares, em Fortaleza.',
     path: '/fotos/',
     body,
     lb: true,
