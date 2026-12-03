@@ -74,7 +74,7 @@ export function postRows(list) {
 
 /** Faixa final de contato (sálvia com trança). */
 export function ctaBand({ title = 'Atendemos online. Marque sua consulta.', text = 'Fale com a Carolina pelo WhatsApp ou por e-mail e tire suas dúvidas sobre o atendimento.', msg } = {}) {
-  return `<section class="cta sec areia" aria-labelledby="h-cta">
+  return `<section class="cta sec salvia" aria-labelledby="h-cta">
   <div class="fundo" aria-hidden="true"><svg data-braid="cta" viewBox="0 0 1440 300" preserveAspectRatio="none"></svg></div>
   <div class="wrap">
     <div>
@@ -82,7 +82,7 @@ export function ctaBand({ title = 'Atendemos online. Marque sua consulta.', text
       <p>${esc(text)}</p>
     </div>
     <div class="acts">
-      ${btn({ href: waUrl(msg), label: `WhatsApp ${site.phoneDisplay}`, variant: 'marrom', wa: true })}
+      ${btn({ href: waUrl(msg), label: `WhatsApp ${site.phoneDisplay}`, variant: 'verde', wa: true })}
       <a class="mail link" href="mailto:${site.email}">${esc(site.email)}</a>
     </div>
   </div>

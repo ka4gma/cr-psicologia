@@ -18,7 +18,7 @@ ${pageHero({ title: 'Psicologia na infância e adolescência', lead: 'Um cuidado
   </div>
 </section>
 
-<section class="infantil sec areia" aria-labelledby="h-tcc">
+<section class="infantil sec salvia" aria-labelledby="h-tcc">
   <div class="wrap duas">
     <div><h2 id="h-tcc">Terapia Cognitivo-Comportamental</h2></div>
     <div class="texto">
@@ -53,12 +53,12 @@ ${trama3}
     <div class="texto">
       <p>Cada criança é única. No trabalho com ABA, por exemplo, o início é uma anamnese e uma entrevista com os pais, seguidas de análise funcional; o programa é personalizado e acompanhado por folhas de registro.</p>
       <p>Para conversar sobre a situação do seu filho ou da sua filha, fale com a Carolina. O atendimento é presencial em Fortaleza e também online.</p>
-      <div class="acts">${btnWa('marrom', 'Conversar pelo WhatsApp')}</div>
+      <div class="acts">${btnWa('verde', 'Conversar pelo WhatsApp')}</div>
     </div>
   </div>
 </section>
 
-<section class="blog sec areia" aria-labelledby="h-rel">
+<section class="blog sec salvia" aria-labelledby="h-rel">
   <div class="wrap">
     <div class="topo"><h2 id="h-rel">Para ler em família</h2><a class="link" href="/blog/">Ver todos os artigos</a></div>
     ${postRows(rel)}

@@ -31,7 +31,7 @@ export function home() {
     <div>
       <h2 id="h-sobre">Formação e experiência clínica</h2>
       <p class="lead">Psicóloga graduada pela Universidade de Fortaleza (UNIFOR), com pós-graduações em Psicomotricidade Relacional e em Terapia Cognitivo-Comportamental na Infância e Adolescência, e especialização em Autismo.</p>
-      ${btnWa('marrom', 'Conversar pelo WhatsApp')}
+      ${btnWa('verde', 'Conversar pelo WhatsApp')}
       <div class="exp-bloco">
         <h3>Experiência</h3>
         ${experienciaBlocos()}
@@ -45,7 +45,7 @@ export function home() {
 </section>
 
 <!-- ATUAÇÃO -->
-<section class="atuacao sec areia" id="atuacao" aria-labelledby="h-atuacao">
+<section class="atuacao sec salvia" id="atuacao" aria-labelledby="h-atuacao">
   <div class="wrap">
     <div class="topo">
       <h2 id="h-atuacao">Cuidado que respeita cada história</h2>
@@ -80,7 +80,7 @@ ${trama3}
   <div class="wrap">
     <div class="topo">
       <h2 id="h-blog">Conteúdos recentes</h2>
-      <a class="link" style="color:var(--marrom)" href="/blog/">Ver todos os artigos</a>
+      <a class="link" style="color:var(--verde)" href="/blog/">Ver todos os artigos</a>
     </div>
     ${postRows(posts.slice(0, 3))}
   </div>
