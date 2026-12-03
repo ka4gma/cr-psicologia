@@ -32,7 +32,7 @@ ${pageHero({ title: p.title, crumbs: [{ label: 'Blog', href: '/blog/' }, { label
       ${sem ? `<p class="lead-post">${esc(p.excerpt)}</p><p class="nota-post">Este artigo não tem texto adicional no site original.</p>` : corpo(p)}
     </div>
     ${tags}
-    <div class="acts">${btnWa('verde', 'Conversar com a Carolina', `Olá Carolina! Li seu artigo "${p.title}" e gostaria de mais informações sobre seu atendimento.`)}</div>
+    <div class="acts">${btnWa('marrom', 'Conversar com a Carolina', `Olá Carolina! Li seu artigo "${p.title}" e gostaria de mais informações sobre seu atendimento.`)}</div>
   </div>
 </article>
 

@@ -84,7 +84,7 @@ export function page({ title, desc, path, body, schema = [], lb = false, ogImage
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(desc)}">
-<meta name="theme-color" content="#2B3F33">
+<meta name="theme-color" content="#6B4A38">
 ${noindex ? '<meta name="robots" content="noindex">' : ''}
 <link rel="canonical" href="${canonicalFor(path)}">
 <meta property="og:title" content="${esc(fullTitle)}">

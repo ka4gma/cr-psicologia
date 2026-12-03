@@ -7,7 +7,7 @@ export function atuacao() {
   const body = `
 ${pageHero({ title: 'Áreas de atuação', lead: 'Atendimento a crianças, adolescentes, adultos e idosos, presencial e online.', crumbs: [{ label: 'Atuação' }] })}
 
-<section class="atuacao atuacao-detalhe sec salvia" aria-label="Áreas de atuação">
+<section class="atuacao atuacao-detalhe sec areia" aria-label="Áreas de atuação">
   <div class="wrap">
     <h2 class="sr-only">Áreas de atuação</h2>
     ${areasRows({ detail: true })}

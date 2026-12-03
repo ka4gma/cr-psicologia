@@ -18,7 +18,7 @@ ${pageHero({ title: 'Contato', lead: 'Atendemos online. Marque sua consulta.', c
         <div><dt>Atendimento</dt><dd>Presencial no consultório e online.</dd></div>
         <div><dt>Redes</dt><dd><a href="${site.social.instagram}" ${external}>Instagram ${esc(site.social.instagramHandle)}</a><br><a href="${site.social.facebook}" ${external}>Facebook</a></dd></div>
       </dl>
-      <div class="acts">${btnWa('verde', 'Chamar no WhatsApp')}</div>
+      <div class="acts">${btnWa('marrom', 'Chamar no WhatsApp')}</div>
     </div>
 
     <form class="form-wa" id="form-contato" novalidate>
@@ -37,12 +37,12 @@ ${pageHero({ title: 'Contato', lead: 'Atendemos online. Marque sua consulta.', c
       </div>
       <div class="campo"><label for="f-msg">Mensagem</label><textarea id="f-msg" name="mensagem" rows="5" placeholder="Conte brevemente como podemos ajudar."></textarea></div>
       <p class="erro" id="f-erro" role="alert" hidden>Escreva seu nome para continuar.</p>
-      <button class="btn btn-verde" type="submit">${icons.wa}Enviar pelo WhatsApp</button>
+      <button class="btn btn-marrom" type="submit">${icons.wa}Enviar pelo WhatsApp</button>
     </form>
   </div>
 </section>
 
-<section class="mapa sec salvia" aria-labelledby="h-mapa">
+<section class="mapa sec areia" aria-labelledby="h-mapa">
   <div class="wrap">
     <h2 id="h-mapa">Como chegar</h2>
     <p class="lead">${esc(a.street)}, ${esc(a.room)}, ${esc(a.district)}, ${esc(a.city)}.</p>

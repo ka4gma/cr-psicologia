@@ -18,12 +18,12 @@ ${pageHero({ title: 'Sobre mim', lead: `Psicóloga clínica em Fortaleza, ${site
       <p class="lead">Psicóloga graduada pela Universidade de Fortaleza (UNIFOR), com pós-graduações em Psicomotricidade Relacional e em Terapia Cognitivo-Comportamental na Infância e Adolescência, especialista em Análise do Comportamento Aplicada (ABA) e em Autismo.</p>
       <p>Tem formação em Terapia do Esquema, Avaliação Psicológica, Transtornos alimentares e Psicoterapia de Grupo, e experiência com Transtornos Globais do Desenvolvimento, TDAH, TOD, TOC, ansiedade e depressão, entre outros.</p>
       <p>Sua vasta experiência na área clínica vem de atendimentos individuais e em grupo de psicoterapia, com base na Terapia Cognitivo-Comportamental.</p>
-      <div class="acts">${btnWa('verde', 'Conversar pelo WhatsApp')}</div>
+      <div class="acts">${btnWa('marrom', 'Conversar pelo WhatsApp')}</div>
     </div>
   </div>
 </section>
 
-<section class="sec salvia formacao-sec" aria-labelledby="h-form">
+<section class="sec areia formacao-sec" aria-labelledby="h-form">
   <div class="wrap">
     <h2 id="h-form">Formação acadêmica e especializações</h2>
     ${formacaoList()}

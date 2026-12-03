@@ -32,12 +32,12 @@
   document.querySelectorAll('svg[data-braid]').forEach(function (svg) {
     var kind = svg.getAttribute('data-braid');
     if (kind === 'hero') {
-      weave(svg, function (i, t) { return [t * 1440, 165 + 34 * Math.sin(TAU * 4.5 * t + i * TAU / 3) - t * 14]; }, 3, 1, '#2B3F33');
-      weave(svg, function (i, t) { return [t * 1440, 230 + 8 * Math.sin(TAU * 8 * t + i * Math.PI) + t * 6]; }, 2, 1, '#2B3F33');
+      weave(svg, function (i, t) { return [t * 1440, 165 + 34 * Math.sin(TAU * 4.5 * t + i * TAU / 3) - t * 14]; }, 3, 1, '#6B4A38');
+      weave(svg, function (i, t) { return [t * 1440, 230 + 8 * Math.sin(TAU * 8 * t + i * Math.PI) + t * 6]; }, 2, 1, '#6B4A38');
     } else if (kind === 'faixa') {
-      weave(svg, function (i, t) { return [t * 1440, 80 + 20 * Math.sin(TAU * 5 * t + i * TAU / 3)]; }, 3, 1, '#2B3F33');
+      weave(svg, function (i, t) { return [t * 1440, 80 + 20 * Math.sin(TAU * 5 * t + i * TAU / 3)]; }, 3, 1, '#6B4A38');
     } else if (kind === 'cta') {
-      weave(svg, function (i, t) { return [t * 1440, 170 + 36 * Math.sin(TAU * 4 * t + i * TAU / 3)]; }, 3, 1, '#A7B49B');
+      weave(svg, function (i, t) { return [t * 1440, 170 + 36 * Math.sin(TAU * 4 * t + i * TAU / 3)]; }, 3, 1, '#E6D9D1');
     }
   });
 
@@ -55,7 +55,7 @@
       weave(tr, function (i, t) {
         var s = sm(0, .4, t), a = amp * sm(.38, .52, t) * (1 - sm(.93, 1, t));
         return [x0[i] + (cx - x0[i]) * s + a * Math.sin(TAU * 2.1 * (t - .38) + i * TAU / 3), t * hh];
-      }, 3, 0, '#2B3F33', 900);
+      }, 3, 0, '#6B4A38', 900);
     };
     var upd = function () {
       var r = box.getBoundingClientRect(), pr = (innerHeight * 0.85 - r.top) / (r.height * 0.9);
