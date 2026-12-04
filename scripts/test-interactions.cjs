@@ -1,6 +1,6 @@
 const {chromium}=require('C:/Projetos/fisio-jessica-redesign/node_modules/playwright');
 (async()=>{let b;for(const ch of ['msedge','chrome']){try{b=await chromium.launch({channel:ch});break}catch(e){}}
-const base='http://localhost:4791';const res=[];const ok=(n,c)=>{res.push((c?'ok   ':'FAIL ')+n)};
+const base='http://localhost:4792';const res=[];const ok=(n,c)=>{res.push((c?'ok   ':'FAIL ')+n)};
 // menu mobile
 let ctx=await b.newContext({viewport:{width:390,height:844}});let pg=await ctx.newPage();
 await pg.goto(base+'/');

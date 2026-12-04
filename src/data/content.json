@@ -216,5 +216,32 @@
       "cap": "Entorno do consultório",
       "pos": "50% 40%"
     }
+  ],
+  "temas": [
+    {
+      "titulo": "Ansiedade",
+      "texto": "Como ela aparece em crianças e adolescentes, e o que pode ajudar.",
+      "post": "ansiedade-infantil"
+    },
+    {
+      "titulo": "TDAH",
+      "texto": "Desatenção, hiperatividade e impulsividade: o que são e como se manifestam.",
+      "post": "_tdah"
+    },
+    {
+      "titulo": "Autismo e terapia ABA",
+      "texto": "O que é a Análise do Comportamento Aplicada e como o atendimento começa.",
+      "post": "terapia-aba-em-fortaleza"
+    },
+    {
+      "titulo": "Birra e limites",
+      "texto": "Como lidar com comportamentos difíceis e por que o limite estrutura a criança.",
+      "post": "2017_10_09_birra"
+    },
+    {
+      "titulo": "Depressão na adolescência",
+      "texto": "Sinais que merecem atenção em crianças e adolescentes.",
+      "post": "2017_06_27_adolescentes"
+    }
   ]
 }

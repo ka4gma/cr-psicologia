@@ -76,6 +76,16 @@
     addEventListener('keydown', function (e) { if (e.key === 'Escape' && n.classList.contains('open')) { close(); b.focus(); } });
   }
 
+
+  /* acordeoes: abertos no desktop, fechados no celular */
+  var dets = [].slice.call(document.querySelectorAll('details[data-mq]'));
+  if (dets.length) {
+    var wide = null;
+    var syncDet = function () { var w = innerWidth > 640; if (w === wide) return; wide = w; dets.forEach(function (d) { d.open = w; }); };
+    dets.forEach(function (d) { d.addEventListener('toggle', function () { if (innerWidth > 640 && !d.open) d.open = true; }); });
+    syncDet(); addEventListener('resize', syncDet);
+  }
+
   /* ---- peças que caem no pano ---- */
   var els = [].slice.call(document.querySelectorAll('.cai'));
   if ('IntersectionObserver' in window && !reduz) {

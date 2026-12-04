@@ -5,7 +5,7 @@ const out={contrast:{},targets:{},headings:[],misc:[]};
 for(const w of [1440,390]){
  const ctx=await b.newContext({viewport:{width:w,height:900}});
  for(const u of pages){
-  const pg=await ctx.newPage();await pg.goto('http://localhost:4791'+u,{waitUntil:'load'});
+  const pg=await ctx.newPage();await pg.goto('http://localhost:4792'+u,{waitUntil:'load'});
   await pg.evaluate(async()=>{for(let y=0;y<document.body.scrollHeight;y+=300){scrollTo(0,y);await new Promise(r=>setTimeout(r,50))}});await pg.waitForTimeout(700);
   await pg.addStyleTag({content:'.js .cai{opacity:1!important;transition:none!important}'});
   const r=await pg.evaluate(()=>{
@@ -39,9 +39,9 @@ for(const w of [1440,390]){
 }
 // zoom 200% (viewport 720 ~ 1440/2) overflow + foco por teclado
 const c2=await b.newContext({viewport:{width:720,height:450}});const p=await c2.newPage();
-for(const u of pages){await p.goto('http://localhost:4791'+u);const o=await p.evaluate(()=>[document.documentElement.scrollWidth,innerWidth]);if(o[0]>o[1])out.misc.push('zoom200 overflow '+u+' '+o.join('>'))}
+for(const u of pages){await p.goto('http://localhost:4792'+u);const o=await p.evaluate(()=>[document.documentElement.scrollWidth,innerWidth]);if(o[0]>o[1])out.misc.push('zoom200 overflow '+u+' '+o.join('>'))}
 // foco visível: tab pelos primeiros 12 elementos na home e medir outline
-const c3=await b.newContext({viewport:{width:1440,height:900}});const q=await c3.newPage();await q.goto('http://localhost:4791/');
+const c3=await b.newContext({viewport:{width:1440,height:900}});const q=await c3.newPage();await q.goto('http://localhost:4792/');
 const foc=[];for(let i=0;i<14;i++){await q.keyboard.press('Tab');foc.push(await q.evaluate(()=>{const e=document.activeElement;const cs=getComputedStyle(e);return (e.textContent||e.getAttribute('aria-label')||e.tagName).trim().slice(0,22)+' | outline '+cs.outlineStyle+' '+cs.outlineWidth})) }
 out.focus=foc;
 console.log(JSON.stringify(out,null,1));await b.close()})();

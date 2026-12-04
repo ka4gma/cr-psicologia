@@ -32,23 +32,75 @@ export function experienciaClinica() {
   return `<p class="tambem"><b>Também com experiência em</b> ${content.experienciaClinica.map(esc).join(', ').replace(/, ([^,]*)$/, ' e $1')}.</p>`;
 }
 
-/** Linhas de áreas de atuação (sem cartões). Na Home, só o resumo. */
+/** Linhas de áreas de atuação (sem cartões). No modo detalhe, cada área é um <details>: aberto no desktop, fechado no celular. */
 export function areasRows({ detail = false } = {}) {
   return `<ul class="areas">
 ${content.areas
-  .map(
-    (a) => `    <li class="area" id="${a.id}">
+  .map((a) =>
+    detail
+      ? `    <li class="area" id="${a.id}">
+      <details class="area-d" data-mq open>
+        <summary><h3>${esc(a.titulo)}</h3></summary>
+        <div class="area-txt"><p>${esc(a.resumo)}</p>${a.corpo.map((p) => `<p>${esc(p)}</p>`).join('')}<p class="area-links"><a class="link" href="${a.mais.href}">${esc(a.mais.label)}</a> <a class="link" href="${waAbout(a.wa)}" ${external}>Conversar sobre este atendimento${novaAba}</a></p></div>
+      </details>
+    </li>`
+      : `    <li class="area" id="${a.id}">
       <h3>${esc(a.titulo)}</h3>
-      <div class="area-txt"><p>${esc(a.resumo)}</p>${
-        detail
-          ? a.corpo.map((p) => `<p>${esc(p)}</p>`).join('') +
-            `<p class="area-links"><a class="link" href="${a.mais.href}">${esc(a.mais.label)}</a> <a class="link" href="${waAbout(a.wa)}" ${external}>Conversar sobre este atendimento${novaAba}</a></p>`
-          : ''
-      }</div>
+      <div class="area-txt"><p>${esc(a.resumo)}</p></div>
     </li>`
   )
   .join('\n')}
   </ul>`;
+}
+
+/** Áreas em duas colunas, só as pedidas (Home). */
+export function areasDupla(ids) {
+  const lista = ids.map((id) => content.areas.find((a) => a.id === id)).filter(Boolean);
+  return `<ul class="areas dupla">
+${lista.map((a) => `    <li class="area"><h3>${esc(a.titulo)}</h3><div class="area-txt"><p>${esc(a.resumo)}</p><p><a class="link" href="/atuacao/#${a.id}">Saiba mais</a></p></div></li>`).join('\n')}
+  </ul>`;
+}
+
+/** Formação resumida: só os títulos pedidos. */
+export function formacaoDestaque(titulos) {
+  const lista = content.formacao.filter((f) => titulos.includes(f.titulo));
+  return `<ul class="formacao" aria-label="Formação em destaque">
+${lista.map((f) => `    <li><b>${esc(f.titulo)}</b><span>${esc(f.detalhe)}</span></li>`).join('\n')}
+  </ul>`;
+}
+
+/** Temas do blog como porta de entrada (cada um leva a um artigo real). */
+export function temasLista() {
+  return `<ul class="temas-lista">
+${content.temas
+  .map((t) => {
+    const p = posts.find((x) => x.key === t.post);
+    return `    <li class="tema"><a href="${p.path}/"><h3>${esc(t.titulo)}</h3><p>${esc(t.texto)}</p><span class="ir">Ler o artigo ${icons.arrow}</span></a></li>`;
+  })
+  .join('\n')}
+  </ul>`;
+}
+
+/** Faixa curta de imprensa, logo abaixo do hero. */
+export function faixaMidia() {
+  return `<div class="faixa">
+  <div class="wrap">
+    <b>Na imprensa</b>
+    ${content.midia.map((m) => `<a href="${m.href}" ${external}>${esc(m.veiculo)}${novaAba}</a>`).join('\n    ')}
+    <a class="mais" href="/entrevista/">Ver entrevistas</a>
+  </div>
+</div>`;
+}
+
+/** Três fotos pregadas em fileira (Home). */
+export function muralCompacto() {
+  const f = Object.fromEntries(content.fotos.map((x) => [x.id, x]));
+  const pr = (id, cls, rot) => print({ src: f[id].src, alt: f[id].alt, cap: f[id].cap, rot, pos: f[id].pos, cls, lightbox: true });
+  return `<div class="mural compacto">
+      ${pr('poltronas', 'm1', '-1.6deg')}
+      ${pr('reuniao', 'm2', '1.4deg')}
+      ${pr('apoio', 'm4', '1.1deg')}
+    </div>`;
 }
 
 /** Recortes de reportagem pregados. */

@@ -14,7 +14,7 @@ const fs=require('fs');
    if(only&&!u.includes(only))continue;
    const pg=await ctx.newPage();const errs=[];
    pg.on('pageerror',e=>errs.push(String(e)));pg.on('console',m=>{if(m.type()==='error'&&!/maps|google/i.test(m.text()))errs.push(m.text())});
-   await pg.goto('http://localhost:4791'+u,{waitUntil:'load'});
+   await pg.goto('http://localhost:4792'+u,{waitUntil:'load'});
    await pg.evaluate(async()=>{for(let y=0;y<document.body.scrollHeight;y+=300){scrollTo(0,y);await new Promise(r=>setTimeout(r,70))}});
    await pg.waitForTimeout(900);
    await pg.evaluate(()=>{const t=document.getElementById('trama-tres');if(t)t.style.setProperty('--corte','0%');scrollTo(0,0)});
