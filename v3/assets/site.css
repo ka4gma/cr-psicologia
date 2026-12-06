@@ -1,18 +1,16 @@
 
-@font-face{font-family:"Gilda Display";font-style:normal;font-weight:400;font-display:swap;src:url(/cr-psicologia/v3/fonts/gilda-display-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:500;font-display:swap;size-adjust:108%;src:url(/cr-psicologia/v3/fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
 @font-face{font-family:"Hanken Grotesk";font-style:normal;font-weight:100 900;font-display:swap;src:url(/cr-psicologia/v3/fonts/hanken-grotesk-latin-wght-normal.woff2) format("woff2")}
-@font-face{font-family:"Herr Von Muellerhoff";font-style:normal;font-weight:400;font-display:swap;src:url(/cr-psicologia/v3/fonts/herr-von-muellerhoff-latin-400-normal.woff2) format("woff2")}
 :root{
   --pano:#2B3F33; --pano-fundo:#223228; --fio:#EFE8D8; --fio-suave:#CDD0BF;
   --salvia:#A7B49B; --latao:#B9965B; --latao-claro:#D8BB82;
   --papelao:#E3E8DA; --verde:#354A3D; --tinta:#232C26; --tinta-suave:#455048; --tinta-media:#2D3A31;
-  --serif:"Gilda Display","Bodoni Moda","Palatino Linotype",Georgia,serif;
+  --serif:"Cormorant Garamond","Palatino Linotype",Georgia,serif;
   --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --script:"Herr Von Muellerhoff","Segoe Script","Brush Script MT",cursive;
   --wrap:min(1240px,100% - 3rem);
-  /* escala tipografica: 8 degraus. Serifa (Gilda) so de --t-xl para cima; abaixo disso, sans 600. */
+  /* escala tipografica: 8 degraus. Serifa (Cormorant Garamond) so de --t-xl para cima; abaixo disso, sans 600. */
   --t-xs:.875rem; --t-sm:1rem; --t-md:1.125rem; --t-lg:1.375rem; --t-xl:1.75rem;
-  --t-2xl:clamp(1.75rem,2.4vw,2.25rem); --t-3xl:clamp(2.25rem,3.6vw,3.25rem); --t-4xl:clamp(2.5rem,4.6vw,4.5rem);
+  --t-2xl:clamp(1.75rem,2.4vw,2.25rem); --t-3xl:clamp(2.25rem,3.6vw,3.25rem); --t-4xl:clamp(2.75rem,5vw,5rem);
   --ease:cubic-bezier(.22,.61,.36,1);
   --furo-claro:radial-gradient(circle,rgba(239,232,216,.14) 1.3px,transparent 1.8px);
   --furo-escuro:radial-gradient(circle,rgba(53,74,61,.16) 1.3px,transparent 1.8px);
@@ -22,7 +20,7 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{margin:0;background:var(--pano);color:var(--tinta);font:400 var(--t-md)/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{max-width:100%;display:block}
 a{color:inherit}
-h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;line-height:1.08;letter-spacing:-.005em;text-wrap:balance}
+h1,h2,h3{font-family:var(--serif);font-weight:500;font-synthesis:none;margin:0;line-height:1.08;letter-spacing:-.005em;text-wrap:balance}
 p{margin:0}
 ::selection{background:var(--latao);color:var(--pano-fundo)}
 .wrap{width:var(--wrap);margin-inline:auto}
@@ -83,7 +81,7 @@ a:hover .seta{transform:translateX(3px)}
 .hero{position:relative;padding-top:clamp(3rem,6vw,5.5rem);padding-bottom:0;overflow:clip}
 .hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(2rem,5vw,5rem);align-items:center;position:relative;z-index:2;padding-bottom:clamp(8rem,13vw,11rem)}
 .hero h1{font-size:var(--t-4xl);line-height:1.06;color:var(--fio);max-width:13em;margin-bottom:2.6rem}
-.hero h1 .scr{font:400 1.7em/.8 var(--script);color:var(--latao-claro);display:block;margin-top:.12em;letter-spacing:0}
+.hero h1 .scr{font-style:normal;color:var(--latao-claro);display:block}
 .hero .sub{font-size:var(--t-lg);color:var(--fio-suave);max-width:31em;margin-bottom:2.25rem}
 .hero .acts{display:flex;flex-wrap:wrap;gap:1.25rem 1.75rem;align-items:center}
 .hero .crp{font-size:var(--t-sm);color:var(--fio-suave)}
@@ -91,7 +89,7 @@ a:hover .seta{transform:translateX(3px)}
 .print.retrato{--r:-2.2deg;width:min(400px,100%)}
 .print img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 10%}
 .print figcaption{padding:.55rem 0 .95rem;text-align:center;color:var(--pano-fundo);line-height:1.3}
-.print figcaption .scr{display:block;font:400 2.5rem/.9 var(--script)}
+.print figcaption .scr{display:block;font:500 1.75rem/1.1 var(--serif);color:var(--pano-fundo)}
 .print figcaption small{font:500 var(--t-xs)/1.3 var(--sans);letter-spacing:.02em;color:var(--tinta-suave)}
 .print .pin{left:50%;top:-8px;margin-left:-8px}
 .trama-hero{position:absolute;left:0;right:0;bottom:0;height:clamp(150px,17vw,250px);z-index:1;pointer-events:none}
