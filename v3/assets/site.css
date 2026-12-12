@@ -555,3 +555,13 @@ dialog.lb .cap{color:var(--fio);text-align:center;margin-top:.8rem;font-size:var
   .pos-nav .prox{text-align:left}
   .pagehero .acts .btn{width:auto}
 }
+
+/* Avaliação neuropsicológica (Home) */
+.neuro h2{font-size:var(--t-3xl);margin-bottom:1.5rem;max-width:12em}
+.neuro .lead{font-size:var(--t-lg);color:var(--fio);max-width:30em}
+.neuro .assina{margin-top:1.25rem;color:var(--fio-suave);max-width:30em}
+.neuro .link{color:var(--fio)}
+.neuro .principios li{border-color:rgba(239,232,216,.25)}
+.neuro .principios li:last-child{border-bottom-color:rgba(239,232,216,.25)}
+.neuro .principios h3{color:var(--fio)}
+.neuro .principios p{color:var(--fio-suave)}
