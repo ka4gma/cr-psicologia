@@ -17,19 +17,19 @@ colors:
   erro: "#8A2F1F"
 typography:
   display:
-    fontFamily: "Gilda Display, Bodoni Moda, Palatino Linotype, Georgia, serif"
+    fontFamily: "Cormorant Garamond, Palatino Linotype, Georgia, serif"
     fontSize: "clamp(2.6rem, 4.7vw, 4.5rem)"
     fontWeight: 400
     lineHeight: 1.06
     letterSpacing: "-0.005em"
   headline:
-    fontFamily: "Gilda Display, Bodoni Moda, Palatino Linotype, Georgia, serif"
+    fontFamily: "Cormorant Garamond, Palatino Linotype, Georgia, serif"
     fontSize: "clamp(2.2rem, 4.2vw, 3.6rem)"
     fontWeight: 400
     lineHeight: 1.08
     letterSpacing: "-0.005em"
   title:
-    fontFamily: "Gilda Display, Bodoni Moda, Palatino Linotype, Georgia, serif"
+    fontFamily: "Cormorant Garamond, Palatino Linotype, Georgia, serif"
     fontSize: "clamp(1.7rem, 2.9vw, 2.5rem)"
     fontWeight: 400
     lineHeight: 1.08
@@ -108,7 +108,7 @@ The brief's pinned starting palette (#F7F5EF, #A7B49B, #354A3D, #DCCBBB, #B98269
 - Ivory thread as the only line motif; brass as the only warm accent.
 - Photos are pinned prints with ivory borders, never rounded frames.
 - Hairline rules with a small brass dot at the start, like a pin on a thread.
-- Self-hosted type: Gilda Display, Hanken Grotesk, Herr Von Muellerhoff.
+- Self-hosted type: Cormorant Garamond (500) e Hanken Grotesk. A assinatura cursiva (Herr Von Muellerhoff) foi removida a pedido da cliente.
 
 ## Colors
 
@@ -144,7 +144,7 @@ A green-on-green palette with ivory thread and a single brass accent. Warmth com
 
 ## Typography
 
-**Display Font:** Gilda Display (fallbacks Bodoni Moda, Palatino Linotype, Georgia, serif)
+**Display Font:** Cormorant Garamond 500 (fallbacks Palatino Linotype, Georgia, serif)
 **Body Font:** Hanken Grotesk (fallbacks system-ui, Segoe UI, Roboto, sans-serif)
 **Signature Font:** Herr Von Muellerhoff (fallbacks Segoe Script, Brush Script MT, cursive)
 

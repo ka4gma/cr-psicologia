@@ -30,6 +30,19 @@ export const icons = {
 export const external = 'target="_blank" rel="noopener"';
 export const novaAba = '<span class="sr-only"> (abre em nova aba)</span>';
 
+
+/** Logo de Carolina em um só lugar: troque o arquivo e os dados em site.json (brand) e todas as aplicações mudam. */
+export function logoSeal({ size = 48, cls = 'logo', lazy = false } = {}) {
+  const b = site.brand;
+  return `<img class="${cls}" src="${b.logo}" alt="${esc(b.logoAlt)}" width="${size}" height="${size}" style="--logo-bg:${b.logoBg}"${lazy ? ' loading="lazy"' : ''}>`;
+}
+
+/** Foto principal de Carolina, também centralizada em site.json (brand). */
+export function carolinaPhoto({ lazy = true, extra = '' } = {}) {
+  const b = site.brand;
+  return `<img src="${b.photo}" alt="${esc(b.photoAlt)}" width="${b.photoW}" height="${b.photoH}" ${lazy ? 'loading="lazy"' : 'fetchpriority="high"'} ${extra}>`;
+}
+
 /** Botão. variant: fio (sobre pano), verde (sobre papelão/sálvia). */
 export function btn({ href, label, variant = 'fio', wa = false, ext = false, extra = '' }) {
   const attrs = wa || ext ? external : '';

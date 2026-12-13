@@ -8,6 +8,7 @@ import { home } from './src/pages/home.js';
 import { sobre } from './src/pages/sobre.js';
 import { atuacao } from './src/pages/atuacao.js';
 import { infantil } from './src/pages/infantil.js';
+import { abordagem } from './src/pages/abordagem.js';
 import { fotos } from './src/pages/fotos.js';
 import { entrevistas } from './src/pages/entrevistas.js';
 import { blogIndex } from './src/pages/blog.js';
@@ -33,11 +34,12 @@ const write = (rel, data) => {
   writeFileSync(f, data);
 };
 
-// --- páginas (URLs originais preservadas; /atuacao/ é nova) ---
+// --- páginas (URLs originais preservadas; /atuacao/ e /abordagem/ são novas) ---
 const pages = [
   ['/', home()],
   ['/sobre-mim/', sobre()],
   ['/atuacao/', atuacao()],
+  ['/abordagem/', abordagem()],
   ['/psicologia-infantil/', infantil()],
   ['/fotos/', fotos()],
   ['/entrevista/', entrevistas()],
@@ -56,9 +58,7 @@ write('assets/site.js', readFileSync(join(root, 'src/scripts/site.js'), 'utf8'))
 // --- assets e fontes ---
 cpSync(join(root, 'public'), dist, { recursive: true });
 const fonts = [
-  ['@fontsource/gilda-display/files/gilda-display-latin-400-normal.woff2', 'gilda-display-latin-400-normal.woff2'],
   ['@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2', 'hanken-grotesk-latin-wght-normal.woff2'],
-  ['@fontsource/herr-von-muellerhoff/files/herr-von-muellerhoff-latin-400-normal.woff2', 'herr-von-muellerhoff-latin-400-normal.woff2'],
 ];
 for (const [src, name] of fonts) {
   const from = join(root, 'node_modules', src);

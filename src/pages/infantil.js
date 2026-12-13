@@ -1,6 +1,6 @@
 import { posts, btnWa } from '../components/ui.js';
 import { page } from '../components/layout.js';
-import { pageHero, trama3, ctaBand, postRows } from '../components/sections.js';
+import { pageHero, tramaFamilia, ctaBand, postRows } from '../components/sections.js';
 
 export function infantil() {
   const rel = ['ansiedade-infantil', '_tdah', '2017_10_09_birra', 'punir-e-educar'].map((k) => posts.find((p) => p.key === k)).filter(Boolean);
@@ -45,7 +45,7 @@ ${pageHero({ title: 'Psicologia na infância e adolescência', lead: 'Um cuidado
   </div>
 </section>
 
-${trama3}
+${tramaFamilia}
 
 <section class="infantil sec papelao claro" aria-labelledby="h-proc">
   <div class="wrap duas">

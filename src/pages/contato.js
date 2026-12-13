@@ -27,11 +27,12 @@ ${pageHero({ title: 'Contato', lead: 'Atendemos online. Marque sua consulta.', c
       <div class="campo"><label for="f-nome">Seu nome</label><input id="f-nome" name="nome" type="text" autocomplete="name" required aria-describedby="f-erro"></div>
       <div class="campo"><label for="f-assunto">Assunto</label>
         <select id="f-assunto" name="assunto">
-          <option>Atendimento para meu filho ou filha</option>
-          <option>Atendimento para adolescente</option>
+          <option>Psicoterapia para mim</option>
+          <option>Avaliação neuropsicológica</option>
+          <option>Grupos</option>
           <option>Autismo e terapia ABA</option>
+          <option>Atendimento para uma criança ou adolescente</option>
           <option>Orientação de pais</option>
-          <option>Atendimento para mim</option>
           <option>Outro assunto</option>
         </select>
       </div>

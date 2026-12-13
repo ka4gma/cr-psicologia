@@ -24,12 +24,75 @@
     "facebook": "http://www.facebook.com/psicologacarolinaramos"
   },
   "nav": [
-    { "label": "Sobre mim", "href": "/sobre-mim/" },
-    { "label": "Atuação", "href": "/atuacao/" },
-    { "label": "Psicologia infantil", "href": "/psicologia-infantil/" },
-    { "label": "Fotos", "href": "/fotos/" },
-    { "label": "Na mídia", "href": "/entrevista/" },
-    { "label": "Blog", "href": "/blog/" },
-    { "label": "Contato", "href": "/contato/" }
+    {
+      "label": "Sobre mim",
+      "href": "/sobre-mim/"
+    },
+    {
+      "label": "Psicoterapia",
+      "href": "/atuacao/"
+    },
+    {
+      "label": "Abordagem",
+      "href": "/abordagem/"
+    },
+    {
+      "label": "Na mídia",
+      "href": "/entrevista/"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog/"
+    },
+    {
+      "label": "Contato",
+      "href": "/contato/"
+    }
+  ],
+  "brand": {
+    "logo": "/img/logo-carolina-ramos.png",
+    "logoAlt": "Logo de Carolina Ramos, psicóloga clínica: monograma CR com borboleta",
+    "logoSize": 375,
+    "logoBg": "#F1E6E2",
+    "favicon": "/img/favicon.png",
+    "touchIcon": "/img/apple-touch-icon.png",
+    "photo": "/img/carolina-ramos.jpg",
+    "photoAlt": "Retrato da psicóloga Carolina Ramos sorrindo, sentada no consultório",
+    "photoW": 880,
+    "photoH": 1100
+  },
+  "footerNav": [
+    {
+      "label": "Sobre mim",
+      "href": "/sobre-mim/"
+    },
+    {
+      "label": "Psicoterapia",
+      "href": "/atuacao/"
+    },
+    {
+      "label": "Abordagem",
+      "href": "/abordagem/"
+    },
+    {
+      "label": "Na mídia",
+      "href": "/entrevista/"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog/"
+    },
+    {
+      "label": "Contato",
+      "href": "/contato/"
+    },
+    {
+      "label": "Fotos do consultório",
+      "href": "/fotos/"
+    },
+    {
+      "label": "Psicologia infantil",
+      "href": "/psicologia-infantil/"
+    }
   ]
 }

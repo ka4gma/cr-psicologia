@@ -69,27 +69,48 @@ ${lista.map((f) => `    <li><b>${esc(f.titulo)}</b><span>${esc(f.detalhe)}</span
   </ul>`;
 }
 
-/** Temas do blog como porta de entrada (cada um leva a um artigo real). */
-export function temasLista() {
-  return `<ul class="temas-lista">
-${content.temas
-  .map((t) => {
-    const p = posts.find((x) => x.key === t.post);
-    return `    <li class="tema"><a href="${p.path}/"><h3>${esc(t.titulo)}</h3><p>${esc(t.texto)}</p><span class="ir">Ler o artigo ${icons.arrow}</span></a></li>`;
-  })
-  .join('\n')}
-  </ul>`;
+/**
+ * Carolina na mídia: cards editoriais.
+ * Cada item de content.imprensa aceita:
+ *  - tipo "reportagem": veiculo, secao, titulo, tema, descricao, data (AAAA-MM[-DD]), dataLabel, href, img (opcional)
+ *  - tipo "video" (entrevistas na TV, a incluir quando houver material confirmado):
+ *    emissora (em veiculo), programa, assunto (em tema), data, href (vídeo ou link original), img (thumbnail, opcional)
+ * Sem img, o card usa composição tipográfica com o nome do veículo.
+ */
+export function imprensaCards(lista = content.imprensa) {
+  return lista
+    .map((m, i) => {
+      const video = m.tipo === 'video';
+      const rotulo = video ? 'Entrevista' : 'Reportagem';
+      const meta = [m.programa, m.dataLabel].filter(Boolean).map(esc).join(' · ');
+      return `<li class="imp imp-${i + 1}${video ? ' imp-video' : ''}">
+      <a class="imp-link" href="${m.href}" ${external}>
+        ${m.img ? `<span class="imp-capa"><img src="${m.img}" alt="" loading="lazy"></span>` : ''}
+        <span class="imp-topo"><b class="imp-veiculo">${esc(m.veiculo)}</b><span class="imp-tipo">${rotulo}${m.secao ? ' · ' + esc(m.secao) : ''}</span></span>
+        <h3>${esc(m.titulo)}</h3>
+        <p class="imp-desc">${esc(m.descricao)}</p>
+        <span class="imp-rodape"><span class="imp-tema">${esc(m.tema)}</span>${m.dataLabel ? `<time${m.data ? ` datetime="${m.data}"` : ''}>${meta}</time>` : ''}</span>
+        <span class="imp-ler">${video ? 'Assistir' : 'Ler a reportagem'} ${icons.ext}${novaAba}</span>
+      </a>
+    </li>`;
+    })
+    .join('\n    ');
 }
 
-/** Faixa curta de imprensa, logo abaixo do hero. */
-export function faixaMidia() {
-  return `<div class="faixa">
+/** Seção "Carolina na mídia" (Home e página /entrevista/). */
+export function secaoMidia({ titulo = 'Carolina na mídia', h = 'h2', mais = true, intro = true } = {}) {
+  return `<section class="midia-ed sec pano" id="midia" aria-labelledby="h-midia">
   <div class="wrap">
-    <b>Na imprensa</b>
-    ${content.midia.map((m) => `<a href="${m.href}" ${external}>${esc(m.veiculo)}${novaAba}</a>`).join('\n    ')}
-    <a class="mais" href="/entrevista/">Ver entrevistas</a>
+    <div class="midia-topo">
+      <${h} id="h-midia">${esc(titulo)}</${h}>
+      ${intro ? '<p class="intro">Participações em reportagens e discussões sobre saúde mental, comportamento e sociedade.</p>' : ''}
+    </div>
+    <ul class="imprensa">
+    ${imprensaCards()}
+    </ul>
+    ${mais ? '<p class="mais"><a class="link" href="/entrevista/">Ver todas as participações</a></p>' : ''}
   </div>
-</div>`;
+</section>`;
 }
 
 /** Três fotos pregadas em fileira (Home). */
@@ -97,9 +118,9 @@ export function muralCompacto() {
   const f = Object.fromEntries(content.fotos.map((x) => [x.id, x]));
   const pr = (id, cls, rot) => print({ src: f[id].src, alt: f[id].alt, cap: f[id].cap, rot, pos: f[id].pos, cls, lightbox: true });
   return `<div class="mural compacto">
-      ${pr('poltronas', 'm1', '-1.6deg')}
-      ${pr('reuniao', 'm2', '1.4deg')}
-      ${pr('apoio', 'm4', '1.1deg')}
+      ${pr('poltronas-quadros', 'm1', '-1.6deg')}
+      ${pr('mesa', 'm2', '1.4deg')}
+      ${pr('sofa-lampada', 'm4', '1.1deg')}
     </div>`;
 }
 
@@ -162,7 +183,7 @@ export function mural() {
     </div>`;
 }
 
-export const trama3 = `<section class="trama sec pano" id="trama" aria-labelledby="h-trama">
+export const tramaFamilia = `<section class="trama sec pano" id="trama" aria-labelledby="h-trama">
   <div class="wrap">
     <h2 id="h-trama">O cuidado é uma trama de três fios</h2>
     <p class="intro">Na Terapia Cognitivo-Comportamental com crianças e adolescentes, o atendimento psicológico se estende à escola e aos familiares, para que o cuidado alcance a criança como um todo.</p>
@@ -175,6 +196,22 @@ export const trama3 = `<section class="trama sec pano" id="trama" aria-labelledb
   </div>
 </section>`;
 
+
+/** Home: a TCC como trança de três fios (pensamentos, emoções, comportamentos). */
+export const tramaAbordagem = `<section class="trama sec pano" id="abordagem" aria-labelledby="h-trama">
+  <div class="wrap">
+    <h2 id="h-trama">Pensamentos, emoções e comportamentos se entrelaçam</h2>
+    <p class="intro">A psicoterapia da Carolina tem base na Terapia Cognitivo-Comportamental (TCC), que ajuda a compreender como o que pensamos, sentimos e fazemos se influencia.</p>
+    <div class="tres">
+      <div><span class="pin" aria-hidden="true"></span><h3>Pensamentos</h3><p>Na psicoterapia, identificam-se os pensamentos que sustentam sentimentos difíceis e comportamentos que não ajudam.</p></div>
+      <div><span class="pin" aria-hidden="true"></span><h3>Emoções</h3><p>Compreender o que se sente, e de onde isso vem, é parte do caminho. A psicoeducação ajuda a entender essas experiências.</p></div>
+      <div><span class="pin" aria-hidden="true"></span><h3>Comportamentos</h3><p>Olhar para o que se faz no dia a dia e, quando fizer sentido, construir outras formas de responder.</p></div>
+    </div>
+    <div class="trama-svg" id="trama-svg"><svg id="trama-tres" aria-hidden="true"></svg><span class="pin" aria-hidden="true"></span></div>
+    <p class="mais"><a class="link" href="/abordagem/">Conhecer a abordagem terapêutica</a></p>
+  </div>
+</section>`;
+
 /** Dados estruturados do consultório (schema.org). */
 export function orgSchema() {
   const a = site.address;
@@ -182,11 +219,11 @@ export function orgSchema() {
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
     name: site.name,
-    description: 'Psicóloga clínica em Fortaleza: Neuropsicologia, Terapia Cognitivo-Comportamental, infância e adolescência, autismo e terapia ABA, psicomotricidade relacional.',
+    description: 'Psicóloga clínica em Fortaleza: psicoterapia com base na Terapia Cognitivo-Comportamental, avaliação neuropsicológica e grupos. Atendimento presencial e online.',
     url: site.siteUrl,
     telephone: '+' + site.whatsappNumber,
     email: site.email,
-    image: site.siteUrl + '/img/carolina-retrato.jpg',
+    image: site.siteUrl + site.brand.photo,
     address: { '@type': 'PostalAddress', streetAddress: `${a.street}, ${a.room}`, addressLocality: a.city, addressRegion: a.state, addressCountry: 'BR' },
     sameAs: [site.social.instagram, site.social.facebook],
     employee: { '@type': 'Person', name: site.person, jobTitle: 'Psicóloga clínica' },

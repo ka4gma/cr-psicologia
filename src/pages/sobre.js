@@ -1,4 +1,4 @@
-import { site, esc, btnWa } from '../components/ui.js';
+import { site, esc, btnWa, carolinaPhoto } from '../components/ui.js';
 import { page } from '../components/layout.js';
 import { pageHero, formacaoList, experienciaBlocos, experienciaClinica, ctaBand, orgSchema } from '../components/sections.js';
 
@@ -10,12 +10,12 @@ ${pageHero({ title: 'Sobre mim', lead: `Psicóloga clínica em Fortaleza, ${site
   <div class="wrap bio-grid">
     <figure class="print retrato cai" style="--r0:-6deg">
       <span class="pin" aria-hidden="true"></span>
-      <img src="/img/carolina-retrato.jpg" alt="Retrato da psicóloga Carolina Ramos" width="313" height="399" loading="lazy">
+      ${carolinaPhoto()}
       <figcaption><span class="scr">${esc(site.person)}</span><small>${esc(site.role)} · ${esc(site.crp)}</small></figcaption>
     </figure>
     <div class="bio-txt">
       <h2 id="h-bio">Carolina Ramos</h2>
-      <p class="lead">Psicóloga graduada pela Universidade de Fortaleza (UNIFOR), especialista em Neuropsicologia (UNIFOR) e em Terapia Cognitivo-Comportamental (CTC VEDA), com pós-graduação em Psicomotricidade Relacional e especialização em Análise do Comportamento Aplicada (ABA) e em Autismo.</p>
+      <p class="lead">Carolina atua na clínica com psicoterapia voltada à saúde mental, com escuta profissional e acolhimento. É graduada pela Universidade de Fortaleza (UNIFOR), especialista em Neuropsicologia (UNIFOR) e em Terapia Cognitivo-Comportamental (CTC VEDA), com pós-graduação em Psicomotricidade Relacional e especialização em Análise do Comportamento Aplicada (ABA) e em Autismo.</p>
       <p>Tem formação em Terapia do Esquema, Avaliação Psicológica, Transtornos alimentares e Psicoterapia de Grupo, e experiência com Transtornos Globais do Desenvolvimento, TDAH, TOD, TOC, ansiedade e depressão, entre outros.</p>
       <p>Sua vasta experiência na área clínica vem de atendimentos individuais e em grupo de psicoterapia, com base na Terapia Cognitivo-Comportamental.</p>
       <div class="acts">${btnWa('verde', 'Conversar pelo WhatsApp')}</div>
@@ -34,7 +34,7 @@ ${pageHero({ title: 'Sobre mim', lead: `Psicóloga clínica em Fortaleza, ${site
   <div class="wrap trajetoria">
     <div>
       <h2 id="h-exp">Trajetória profissional</h2>
-      <p class="lead">Da clínica à escola e ao hospital, o trabalho sempre olhou para a criança, a família e o ambiente em que ela cresce.</p>
+      <p class="lead">Da clínica ao hospital e à escola, a trajetória reúne atendimento individual, grupos e orientação.</p>
     </div>
     <div>
       ${experienciaBlocos()}
@@ -47,7 +47,7 @@ ${ctaBand()}
 `;
   return page({
     title: 'Sobre mim: Psicóloga Carolina Ramos',
-    desc: 'Formação, especializações e experiência da psicóloga Carolina Ramos (CRP 11/09406): especialista em Neuropsicologia (UNIFOR) e em TCC (CTC VEDA), Psicomotricidade Relacional, ABA e Autismo.',
+    desc: 'Formação, especializações e experiência da psicóloga Carolina Ramos (CRP 11/09406): especialista em Neuropsicologia (UNIFOR) e em TCC (CTC VEDA), com atuação em psicoterapia, grupos e avaliação neuropsicológica.',
     path: '/sobre-mim/',
     body,
     schema: [orgSchema()],

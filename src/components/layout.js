@@ -1,10 +1,9 @@
 // Estrutura comum: <head>, cabeçalho, rodapé, WhatsApp flutuante, lightbox.
-import { site, esc, icons, external, waUrl, mapsUrl, btn } from './ui.js';
+import { site, esc, icons, external, waUrl, mapsUrl, btn, logoSeal } from './ui.js';
 
 const fontFaces = `
-@font-face{font-family:"Gilda Display";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/gilda-display-latin-400-normal.woff2) format("woff2")}
-@font-face{font-family:"Hanken Grotesk";font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/hanken-grotesk-latin-wght-normal.woff2) format("woff2")}
-@font-face{font-family:"Herr Von Muellerhoff";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/herr-von-muellerhoff-latin-400-normal.woff2) format("woff2")}`;
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:500;font-display:swap;size-adjust:108%;src:url(/fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Hanken Grotesk";font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/hanken-grotesk-latin-wght-normal.woff2) format("woff2")}`;
 export const fontCss = fontFaces;
 
 const canonicalFor = (path) => site.siteUrl + path;
@@ -19,7 +18,7 @@ export function header(current) {
   return `<header class="header" id="topo">
   <div class="wrap">
     <a class="brand" href="/" aria-label="${esc(site.name)}, página inicial">
-      <img src="/img/logo-mark-white.png" alt="" width="44" height="44">
+      ${logoSeal({ size: 48, cls: "logo" })}
       <span><b>${esc(site.name)}</b><span>${esc(site.person)} · Psicóloga</span></span>
     </a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu"><span class="bars"><i></i><i></i><i></i></span></button>
@@ -37,12 +36,12 @@ export function footer() {
   <div class="wrap">
     <div class="cols">
       <div>
-        <img class="lg" src="/img/logo-full-white.png" alt="${esc(site.person)}, psicóloga clínica" width="170" height="190" loading="lazy">
+        ${logoSeal({ size: 150, cls: "logo lg", lazy: true })}
         <p style="max-width:28ch;font-size:.98rem">Psicóloga ${esc(site.person)}<br>${esc(site.crp)}</p>
       </div>
       <div>
         <h3>Navegação</h3>
-        <ul>${site.nav.map((n) => `<li><a href="${n.href}">${esc(n.label)}</a></li>`).join('')}</ul>
+        <ul>${site.footerNav.map((n) => `<li><a href="${n.href}">${esc(n.label)}</a></li>`).join('')}</ul>
       </div>
       <div>
         <h3>Contato</h3>
@@ -75,7 +74,7 @@ export const lightbox = `<dialog class="lb" id="lb" aria-label="Imagem ampliada"
  * Monta uma página completa.
  * @param {{title:string, desc:string, path:string, body:string, schema?:object[], lb?:boolean, ogImage?:string, noindex?:boolean, bodyAttrs?:string}} p
  */
-export function page({ title, desc, path, body, schema = [], lb = false, ogImage = '/img/carolina-retrato.jpg', noindex = false, bodyAttrs = '' }) {
+export function page({ title, desc, path, body, schema = [], lb = false, ogImage = site.brand.photo, noindex = false, bodyAttrs = '' }) {
   const fullTitle = path === '/' ? title : `${title} | ${site.name}`;
   const ld = schema.map((s) => `<script type="application/ld+json">${JSON.stringify(s)}</script>`).join('\n');
   return `<!doctype html>
@@ -93,8 +92,9 @@ ${noindex ? '<meta name="robots" content="noindex">' : ''}
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:image" content="${canonicalFor(ogImage)}">
-<link rel="icon" type="image/png" href="/img/favicon.png">
-<link rel="preload" href="/fonts/gilda-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" type="image/png" href="${site.brand.favicon}">
+<link rel="apple-touch-icon" href="${site.brand.touchIcon}">
+<link rel="preload" href="/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 ${ld}

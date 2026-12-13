@@ -61,46 +61,46 @@
   ],
   "areas": [
     {
-      "id": "infancia-adolescencia",
-      "titulo": "Infância e adolescência",
-      "resumo": "Psicoterapia cognitivo-comportamental com psicoeducação e jogos lúdicos, com atenção ao desenvolvimento e ao contexto escolar e familiar.",
-      "corpo": [
-        "O atendimento psicológico na infância e na adolescência usa a Terapia Cognitivo-Comportamental em forma de psicoterapia, para que a criança ou o adolescente entenda de forma clara a origem de seus comportamentos.",
-        "Por meio da psicoeducação, identificam-se os pensamentos disfuncionais que causam sentimentos ruins e comportamentos inadequados. Os jogos lúdicos permitem acessar questões que o paciente não expressa de forma natural."
-      ],
-      "mais": {
-        "label": "Ver a página de psicologia infantil",
-        "href": "/psicologia-infantil/"
-      },
-      "wa": "atendimento na infância e adolescência"
-    },
-    {
       "id": "adultos",
-      "titulo": "Psicoterapia para adultos",
-      "resumo": "Psicoterapia individual para adultos, presencial ou online, com base na Terapia Cognitivo-Comportamental.",
+      "titulo": "Psicoterapia individual",
+      "resumo": "Psicoterapia individual, presencial ou online, com base na Terapia Cognitivo-Comportamental.",
       "corpo": [
-        "A Carolina atende adultos em psicoterapia individual, no consultório em Fortaleza ou online.",
+        "A Carolina atende em psicoterapia individual, no consultório em Fortaleza ou online.",
         "É especialista em Terapia Cognitivo-Comportamental (CTC VEDA) e atende todas as idades. Sua experiência clínica inclui ansiedade, depressão e outras queixas."
       ],
       "mais": {
-        "label": "Ver formação e experiência",
-        "href": "/sobre-mim/"
+        "label": "Conhecer a abordagem",
+        "href": "/abordagem/"
       },
-      "wa": "psicoterapia para adultos"
+      "wa": "psicoterapia individual"
     },
     {
       "id": "avaliacao-neuropsicologica",
       "titulo": "Avaliação neuropsicológica",
-      "resumo": "Avaliação neuropsicológica realizada por psicóloga especialista em Neuropsicologia pela UNIFOR.",
+      "resumo": "Avaliação neuropsicológica realizada por psicóloga especialista em Neuropsicologia pela UNIFOR, com fundamentação científica.",
       "corpo": [
-        "A Carolina é especialista em Neuropsicologia pela Universidade de Fortaleza (UNIFOR) e realiza avaliação neuropsicológica.",
-        "Para saber como funciona a avaliação, para quem é indicada e como agendar, fale diretamente com ela."
+        "A avaliação investiga funções cognitivas, como atenção, memória, linguagem e funções executivas, além de aspectos emocionais e comportamentais. Combina entrevistas, testes padronizados e observação clínica.",
+        "Um diagnóstico correto é o ponto de partida para o tratamento adequado. A avaliação contribui para identificar e diferenciar quadros com sinais parecidos, como TDAH, Transtorno do Espectro Autista (TEA) e outros transtornos do neurodesenvolvimento, e transtornos psiquiátricos como transtorno de ansiedade generalizada (TAG), transtorno de personalidade borderline (TPB) e transtorno afetivo bipolar (TAB), entre outros.",
+        "Para saber para quem a avaliação é indicada e como agendar, fale diretamente com a Carolina."
       ],
       "mais": {
         "label": "Ver formação e experiência",
         "href": "/sobre-mim/"
       },
       "wa": "avaliação neuropsicológica"
+    },
+    {
+      "id": "grupos",
+      "titulo": "Grupos",
+      "resumo": "Grupos de psicoterapia, além de grupos voltados ao brincar funcional e a crianças com sobrepeso ou obesidade.",
+      "corpo": [
+        "Além dos atendimentos individuais, a experiência clínica inclui grupos de psicoterapia com base na Terapia Cognitivo-Comportamental."
+      ],
+      "mais": {
+        "label": "Ver experiência completa",
+        "href": "/sobre-mim/"
+      },
+      "wa": "grupos"
     },
     {
       "id": "autismo-aba",
@@ -117,20 +117,6 @@
       "wa": "autismo e terapia ABA"
     },
     {
-      "id": "orientacao-de-pais",
-      "titulo": "Orientação de pais",
-      "resumo": "O acompanhamento psicológico se estende à escola e à família, porque o processo alcança toda a rede de cuidado da criança e do adolescente.",
-      "corpo": [
-        "A psicologia infantil se estende à escola e aos familiares, tendo em vista que o tratamento precisa alcançar sua totalidade.",
-        "Em sua maioria, os encaminhamentos para o atendimento psicológico são feitos por professores, familiares ou médicos, quando a frequência de comportamentos inadequados é percebida de forma intensa."
-      ],
-      "mais": {
-        "label": "Ler sobre limites e birra",
-        "href": "/single-post/2017/10/09/birra/"
-      },
-      "wa": "orientação de pais"
-    },
-    {
       "id": "psicomotricidade-relacional",
       "titulo": "Psicomotricidade Relacional",
       "resumo": "Pós-graduação em Psicomotricidade Relacional, com sessões na Educação Infantil e grupos realizados na clínica.",
@@ -145,17 +131,32 @@
       "wa": "psicomotricidade relacional"
     },
     {
-      "id": "grupos",
-      "titulo": "Grupos",
-      "resumo": "Grupos de psicoterapia, de brincar funcional para crianças com TEA e para crianças com sobrepeso ou obesidade grau 1.",
+      "id": "infancia-adolescencia",
+      "titulo": "Infância e adolescência",
+      "resumo": "Psicoterapia cognitivo-comportamental com psicoeducação e jogos lúdicos, com atenção ao desenvolvimento e ao contexto escolar e familiar.",
       "corpo": [
-        "Além dos atendimentos individuais, a experiência clínica inclui grupos de psicoterapia com base na Terapia Cognitivo-Comportamental."
+        "O atendimento psicológico na infância e na adolescência usa a Terapia Cognitivo-Comportamental em forma de psicoterapia, para que a criança ou o adolescente entenda de forma clara a origem de seus comportamentos.",
+        "Por meio da psicoeducação, identificam-se os pensamentos disfuncionais que causam sentimentos ruins e comportamentos inadequados. Os jogos lúdicos permitem acessar questões que o paciente não expressa de forma natural."
       ],
       "mais": {
-        "label": "Ver experiência completa",
-        "href": "/sobre-mim/"
+        "label": "Ver a página de psicologia infantil",
+        "href": "/psicologia-infantil/"
       },
-      "wa": "grupos"
+      "wa": "atendimento na infância e adolescência"
+    },
+    {
+      "id": "orientacao-de-pais",
+      "titulo": "Orientação de pais",
+      "resumo": "O acompanhamento psicológico se estende à escola e à família, porque o processo alcança toda a rede de cuidado da criança e do adolescente.",
+      "corpo": [
+        "A psicologia infantil se estende à escola e aos familiares, tendo em vista que o tratamento precisa alcançar sua totalidade.",
+        "Em sua maioria, os encaminhamentos para o atendimento psicológico são feitos por professores, familiares ou médicos, quando a frequência de comportamentos inadequados é percebida de forma intensa."
+      ],
+      "mais": {
+        "label": "Ler sobre limites e birra",
+        "href": "/single-post/2017/10/09/birra/"
+      },
+      "wa": "orientação de pais"
     }
   ],
   "midia": [
@@ -182,31 +183,66 @@
   ],
   "fotos": [
     {
-      "id": "poltronas",
-      "src": "/img/consultorio-poltronas.webp",
-      "alt": "Sala de atendimento com duas poltronas, tapete e papel de parede de folhagens",
-      "cap": "Sala de atendimento com poltronas e papel de parede de folhagens",
+      "id": "poltronas-quadros",
+      "src": "/img/consultorio-poltronas-quadros.webp",
+      "alt": "Sala de atendimento com duas poltronas cinza, mesa lateral redonda e dois quadros na parede",
+      "cap": "Sala de atendimento com poltronas e quadros",
       "pos": "50% 50%"
     },
     {
-      "id": "reuniao",
-      "src": "/img/consultorio-sala-reuniao.webp",
-      "alt": "Sala com mesa de madeira, cadeiras e a marca da psicóloga iluminada na parede",
-      "cap": "Sala com mesa de madeira e a marca da psicóloga na parede",
+      "id": "mesa",
+      "src": "/img/consultorio-mesa.webp",
+      "alt": "Mesa de madeira com cadeiras de couro caramelo e luminária pendente",
+      "cap": "Mesa de atendimento e cadeiras de couro",
       "pos": "50% 50%"
     },
     {
-      "id": "apoio",
-      "src": "/img/consultorio-apoio.webp",
-      "alt": "Espaço de apoio com bancada clara, sofá e painel de madeira",
-      "cap": "Espaço de apoio com bancada e sofá",
-      "pos": "50% 62%"
+      "id": "entrada",
+      "src": "/img/consultorio-entrada.webp",
+      "alt": "Consultório com estante de madeira, mesa e cadeiras de couro",
+      "cap": "Consultório com mesa e estante",
+      "pos": "50% 50%"
     },
     {
-      "id": "corredor",
-      "src": "/img/entorno-fachada.webp",
-      "alt": "Corredor de acesso ao consultório, com iluminação natural",
-      "cap": "Corredor de acesso ao consultório",
+      "id": "mesa-luz",
+      "src": "/img/consultorio-mesa-luz.webp",
+      "alt": "Sala com mesa, cadeiras de couro e faixa de luz no teto",
+      "cap": "Sala com iluminação indireta",
+      "pos": "50% 50%"
+    },
+    {
+      "id": "sofa-lampada",
+      "src": "/img/consultorio-sofa-lampada.webp",
+      "alt": "Cantinho de apoio com sofá, planta e lâmpada desenhada na parede",
+      "cap": "Espaço de apoio com sofá e planta",
+      "pos": "50% 50%"
+    },
+    {
+      "id": "apoio-lampada",
+      "src": "/img/consultorio-apoio-lampada.webp",
+      "alt": "Bancada de apoio com purificador de água, cafeteira e lâmpada desenhada na parede",
+      "cap": "Bancada de apoio",
+      "pos": "50% 50%"
+    },
+    {
+      "id": "estante",
+      "src": "/img/consultorio-estante.webp",
+      "alt": "Estante de madeira com livros, plantas e objetos de decoração",
+      "cap": "Estante com livros e plantas",
+      "pos": "50% 50%"
+    },
+    {
+      "id": "estante-2",
+      "src": "/img/consultorio-estante-2.webp",
+      "alt": "Estante de madeira com livros, ampulheta e plantas",
+      "cap": "Detalhe da estante",
+      "pos": "50% 50%"
+    },
+    {
+      "id": "porta-65g",
+      "src": "/img/consultorio-porta-65g.webp",
+      "alt": "Entrada da sala 65G, com porta azul, banco de madeira e plantas",
+      "cap": "Entrada da sala 65G",
       "pos": "50% 50%"
     },
     {
@@ -217,31 +253,54 @@
       "pos": "50% 40%"
     }
   ],
-  "temas": [
+  "imprensa": [
     {
-      "titulo": "Ansiedade",
-      "texto": "Como ela aparece em crianças e adolescentes, e o que pode ajudar.",
-      "post": "ansiedade-infantil"
+      "tipo": "reportagem",
+      "veiculo": "Diário do Nordeste",
+      "secao": "Ceará",
+      "titulo": "Ceará tem taxa de internação de jovens por transtornos mentais acima da média nacional",
+      "tema": "Saúde mental",
+      "descricao": "Reportagem sobre as internações de jovens por transtornos mentais e comportamentais no estado. A psicóloga Carolina Ramos é uma das fontes ouvidas.",
+      "data": "2025-12",
+      "dataLabel": "dezembro de 2025",
+      "href": "https://diariodonordeste.verdesmares.com.br/ceara/ceara-tem-taxa-de-internacao-de-jovens-por-transtornos-mentais-acima-da-media-nacional-1.3721314",
+      "img": null
     },
     {
-      "titulo": "TDAH",
-      "texto": "Desatenção, hiperatividade e impulsividade: o que são e como se manifestam.",
-      "post": "_tdah"
+      "tipo": "reportagem",
+      "veiculo": "Diário do Nordeste",
+      "secao": "Ceará",
+      "titulo": "Mais de 12 mil idosos autistas foram registrados pelo Censo no CE; entenda como diagnóstico é feito",
+      "tema": "Autismo e diagnóstico",
+      "descricao": "Reportagem sobre o autismo na população idosa e sobre como o diagnóstico é feito. Carolina Ramos, neuropsicóloga, explica a avaliação.",
+      "data": "2025-05",
+      "dataLabel": "maio de 2025",
+      "href": "https://diariodonordeste.verdesmares.com.br/ceara/mais-de-12-mil-idosos-autistas-foram-registrados-pelo-censo-no-ce-entenda-como-diagnostico-e-feito-1.3653116",
+      "img": null
     },
     {
-      "titulo": "Autismo e terapia ABA",
-      "texto": "O que é a Análise do Comportamento Aplicada e como o atendimento começa.",
-      "post": "terapia-aba-em-fortaleza"
+      "tipo": "reportagem",
+      "veiculo": "Diário do Nordeste",
+      "secao": "Ceará",
+      "titulo": "‘Desafio do apagão’ no TikTok alerta sobre jogos perigosos na internet; especialistas orientam pais",
+      "tema": "Comportamento e segurança digital",
+      "descricao": "Reportagem sobre os riscos dos desafios perigosos na internet. A psicóloga Carolina Ramos comenta o comportamento e a exposição a esses conteúdos.",
+      "data": "2023-01",
+      "dataLabel": "janeiro de 2023",
+      "href": "https://diariodonordeste.verdesmares.com.br/ceara/desafio-do-apagao-no-tiktok-alerta-sobre-jogos-perigosos-na-internet-especialistas-orientam-pais-1.3326995",
+      "img": null
     },
     {
-      "titulo": "Birra e limites",
-      "texto": "Como lidar com comportamentos difíceis e por que o limite estrutura a criança.",
-      "post": "2017_10_09_birra"
-    },
-    {
-      "titulo": "Depressão na adolescência",
-      "texto": "Sinais que merecem atenção em crianças e adolescentes.",
-      "post": "2017_06_27_adolescentes"
+      "tipo": "reportagem",
+      "veiculo": "Diário do Nordeste",
+      "secao": "Metro",
+      "titulo": "Onde estão os alunos cearenses distantes das escolas há 8 meses?",
+      "tema": "Impactos do afastamento escolar",
+      "descricao": "Reportagem sobre o afastamento escolar e seus impactos sociais e emocionais. Carolina Ramos, psicóloga e analista do comportamento, é uma das especialistas citadas.",
+      "data": "2020-11",
+      "dataLabel": "novembro de 2020",
+      "href": "https://diariodonordeste.verdesmares.com.br/metro/onde-estao-os-alunos-cearenses-distantes-das-escolas-ha-8-meses-1.3013884",
+      "img": null
     }
   ]
 }

@@ -51,7 +51,7 @@ ${ctaBand()}
     desc: desc,
     path: p.path + '/',
     body,
-    ogImage: p.cover ? `/img/blog/${p.cover}.webp` : '/img/carolina-retrato.jpg',
+    ogImage: p.cover ? `/img/blog/${p.cover}.webp` : site.brand.photo,
     schema: [
       {
         '@context': 'https://schema.org',

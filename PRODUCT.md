@@ -10,13 +10,13 @@ web
 Gerador estático em Node, sem framework (`build.mjs`, `src/`), saída em `dist/` com as URLs originais. Decisão tomada pelo agente (stack delegada pelo usuário): conteúdo estático, SEO por HTML real, nada de servidor. Protótipo anterior da Home em `index.src.html`. Não publicar nem alterar o domínio original.
 
 ## Users
-Principal: pais e responsáveis de crianças e adolescentes de Fortaleza (CE), que procuram uma psicóloga clínica e precisam confiar antes de escrever. Secundário: adultos e idosos (o site original cita atendimento a esses públicos), profissionais que encaminham (professores, médicos, escolas).
+Público geral e adulto que busca cuidar da saúde mental (psicoterapia, autoconhecimento, bem-estar emocional), em Fortaleza (CE) e online. Atualização de posicionamento pedida pela própria Carolina: o site NÃO enfatiza crianças e adolescentes; esse conteúdo segue como página secundária (/psicologia-infantil/), fora da navegação principal e da Home.
 
 ## Product Purpose
 Site profissional de Carolina Ramos, psicóloga clínica (CRP 11/09406), marca "CR Psicologia e Saúde". Apresenta quem ela é, a formação, as áreas de atuação, o espaço do consultório, a presença na mídia e o blog, e leva ao contato por WhatsApp. Sucesso: a visita termina em mensagem no WhatsApp, sem tom comercial agressivo.
 
 ## Positioning
-Psicóloga clínica com formação em TCC na infância e adolescência, autismo e ABA, e psicomotricidade relacional, com consultório próprio em Fortaleza e atendimento online. Pontos que outra psicóloga não poderia copiar: o logo (perfil com borboleta em traço contínuo), o consultório com papel de parede botânico, a participação em O Povo e Diário do Nordeste.
+Psicóloga clínica dedicada à saúde mental de forma ampla: escuta profissional, acolhimento, autoconhecimento e autocuidado, com psicoterapia de base TCC, avaliação neuropsicológica e grupos. Formação e experiência (infância, autismo, ABA, psicomotricidade) permanecem nas páginas profissionais, sem definir o eixo da marca. Autoridade: participações no Diário do Nordeste (4 reportagens verificadas) e no Jornal O Povo, consultório próprio em Fortaleza e atendimento online.
 
 ## Operating Context
 Atendimento presencial na Av. Washington Soares, 909, Sala 65G (divergência: metadados dizem Sala 20), Edson Queiroz, Fortaleza, e online. Contato: WhatsApp (85) 98622-4394, carolinaramospsi@gmail.com, Instagram @carolinaramosneuropsi.
@@ -28,7 +28,7 @@ Atendimento presencial na Av. Washington Soares, 909, Sala 65G (divergência: me
 - Não publicar.
 
 ## Brand Commitments
-- Logo real: perfil feminino com borboleta em traço branco contínuo e assinatura "Carolina Ramos / Psicóloga Clínica", sobre verde sálvia. O monograma "CR" do mockup não existe.
+- Logo atual (enviada pela Carolina em dez/2026): selo circular com monograma "CR" e borboleta, anel "carolina ramos · psicóloga clínica", sobre rosa claro (#F1E6E2). Arquivo único, sem versão transparente: aplicada como selo circular, sem recolorir. Centralizada em site.json (brand). A logo antiga (perfil com borboleta) foi retirada.
 - Paleta de partida do briefing: #F7F5EF, #A7B49B, #354A3D, #DCCBBB, #B98269, #30332F. É ponto de partida, não amarra: o usuário rejeitou a leitura "creme + terracota + serifa" como genérica.
 - Verde profundo para CTAs e navegação, conforme briefing.
 

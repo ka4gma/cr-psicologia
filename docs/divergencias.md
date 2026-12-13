@@ -52,3 +52,10 @@ Fonte: formulário BRIFIENG, 1 resposta.
 - Novas entrevistas para a página Entrevistas (veículo, título, data e link).
 - Avaliação neuropsicológica: texto de apresentação (público, etapas, duração) para substituir o texto mínimo atual.
 - Formulário de contato: ela pediu só botões de WhatsApp e Instagram; o formulário atual continua na página Contato, decidir se remove.
+
+## Atualização v3 (posicionamento saúde mental)
+- **Logo:** substituída pela nova (selo "CR" com borboleta, arquivo IMG_9395 do Drive). Só foi cortada a margem vazia; sem recolorir. Entrada única em `src/data/site.json` → `brand`; trocar o arquivo e esses campos atualiza cabeçalho, rodapé, favicon e apple-touch-icon. Pendente: versão em vetor ou PNG transparente, para uso direto sobre o verde escuro.
+- **Foto da Carolina:** nova foto do Drive (recorte 4:5 da selfie vertical), centralizada em `site.json` → `brand.photo`. A foto antiga (313×399) foi retirada do site.
+- **Mídia:** 4 reportagens do Diário do Nordeste, com título, veículo e mês/ano conferidos nas próprias páginas (todas citam a Carolina). A reportagem de maio/2025 tem data inconsistente no próprio texto (quarta-feira 23), por isso só mês e ano. Sem imagens de capa: reprodução precisa de autorização do veículo; usada composição tipográfica. Entrevistas de TV: estrutura pronta em `content.imprensa` (`tipo: "video"`), nada publicado sem material confirmado.
+- **Textos novos a validar com a Carolina:** seções "A importância da psicoterapia", "Autoconhecimento e autocuidado" e "Como funciona o acompanhamento" (nada sobre duração e valores, que ela precisa informar).
+- **Navegação:** Sobre mim · Psicoterapia (/atuacao/) · Abordagem (/abordagem/, nova) · Na mídia · Blog · Contato. Fotos e Psicologia infantil seguem no ar (rodapé), URLs preservadas.

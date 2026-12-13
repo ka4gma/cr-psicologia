@@ -49,3 +49,10 @@ Lista completa em `docs/divergencias.md`. Resumo:
 4. O artigo "Feliz 2021!" não tem texto no site original (só a descrição).
 5. As imagens dos artigos são as do blog original (bancos de imagem); avaliar se querem mantê-las.
 6. Data do Diário do Nordeste não verificada.
+
+
+## Trocar logo e foto
+Edite `src/data/site.json` → `brand` (logo, logoAlt, logoBg, favicon, touchIcon, photo, photoAlt) e coloque os arquivos em `public/img/`. Nenhum componente referencia o arquivo diretamente.
+
+## Adicionar reportagens e entrevistas
+Inclua um item em `src/data/content.json` → `imprensa`. Reportagem: `tipo "reportagem"`, `veiculo`, `secao`, `titulo`, `tema`, `descricao`, `data` (AAAA-MM), `dataLabel`, `href`, `img` (opcional). Entrevista de TV: `tipo "video"` com `veiculo` (emissora), `programa`, `tema` (assunto), `data`, `href` (vídeo ou link original) e `img` (thumbnail, opcional). Só inclua com material confirmado.
