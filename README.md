@@ -56,3 +56,7 @@ Edite `src/data/site.json` → `brand` (logo, logoAlt, logoBg, favicon, touchIco
 
 ## Adicionar reportagens e entrevistas
 Inclua um item em `src/data/content.json` → `imprensa`. Reportagem: `tipo "reportagem"`, `veiculo`, `secao`, `titulo`, `tema`, `descricao`, `data` (AAAA-MM), `dataLabel`, `href`, `img` (opcional). Entrevista de TV: `tipo "video"` com `veiculo` (emissora), `programa`, `tema` (assunto), `data`, `href` (vídeo ou link original) e `img` (thumbnail, opcional). Só inclua com material confirmado.
+
+## Domínio próprio
+
+Migração para carolinaramospsi.com (CNAME, workflow manual, DNS da Carolina, HTTPS): ver [MIGRACAO-DOMINIO-CAROLINA.md](MIGRACAO-DOMINIO-CAROLINA.md).

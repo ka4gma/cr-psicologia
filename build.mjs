@@ -75,4 +75,7 @@ write(
 );
 write('robots.txt', NOINDEX ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\nSitemap: ${site.siteUrl}/sitemap.xml\n`);
 
+// CNAME so em build de producao (raiz, indexavel): build de homologacao (BASE/NOINDEX) nao pode ativar o dominio proprio.
+if (!BASE && !NOINDEX) write('CNAME', new URL(site.siteUrl).hostname + '\n');
+
 console.log(`dist: ${pages.length} páginas + 404`);

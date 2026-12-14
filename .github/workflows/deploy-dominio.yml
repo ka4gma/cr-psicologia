@@ -1,0 +1,51 @@
+# Publica o site na RAIZ do dominio proprio (carolinaramospsi.com) via GitHub Pages (Actions).
+# Execucao SOMENTE manual (workflow_dispatch): nada e publicado ate alguem disparar.
+# Pre-requisito: Settings > Pages > Source = "GitHub Actions" e dominio personalizado = carolinaramospsi.com
+# (ver MIGRACAO-DOMINIO-CAROLINA.md, secao "Virada").
+name: Publicar no dominio proprio
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # Build de producao: sem BASE (raiz) e sem NOINDEX (indexavel). Gera dist/CNAME.
+      - run: npm run build
+      - run: npm test
+      - name: Conferir artefato (CNAME, robots, sem noindex)
+        run: |
+          test "$(cat dist/CNAME)" = "carolinaramospsi.com"
+          grep -q "^Allow: /" dist/robots.txt
+          ! grep -rq --exclude=404.html 'name="robots" content="noindex"' dist
+          ! grep -rq "cr-psicologia" dist
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
