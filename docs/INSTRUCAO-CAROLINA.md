@@ -3,7 +3,7 @@
 Oi, Carolina! O novo site está pronto e vai continuar hospedado no seu Wix, no mesmo domínio (carolinaramospsi.com). O site atual continua no ar até você confirmar a troca. São 2 passos seus:
 
 ## 1. Iniciar a migração (só você, como dona do site, consegue)
-No painel do site, procure **Headless** (ou "Configurações do Headless") e clique em **Iniciar migração**.
+No painel do site: **Configurações** > **Desenvolvimento e integrações** > **Headless Settings** (Configurações do Headless). Role a página até **Headless Migration** e clique em **Start Migration** (Iniciar migração) e depois em **Start now**. Revise a lista de apps e clique em **Continue**.
 Isso cria uma prévia do novo site. **O site atual não muda e continua no ar.** Se não encontrar a opção, mande um print da tela.
 Avise quando terminar. Em seguida o novo site é publicado na prévia e você confere.
 
