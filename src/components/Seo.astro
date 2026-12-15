@@ -1,10 +1,10 @@
 ---
-// Metadados por página. Modo "own": a página entrega title, description, canonical, Open Graph,
-// Twitter Cards e JSON-LD. Modo "wix": só o que o Wix não gerencia (o painel do Wix é dono de
+// Metadados por página. Modo "own" (PUBLIC_SEO_MODE=own, só para prévia fora do Wix): a página entrega title, description, canonical, Open Graph,
+// Twitter Cards e JSON-LD. Modo "wix" (padrão em produção): só o que o Wix não gerencia (o painel do Wix é dono de
 // title/description/canonical/social em páginas principais; ver docs/WIX-HEADLESS.md).
 import { site } from '../lib/ui.js';
 const { title, desc, path, ogImage, noindex = false, schema = [] } = Astro.props;
-const mode = import.meta.env.PUBLIC_SEO_MODE || 'own';
+const mode = import.meta.env.PUBLIC_SEO_MODE || 'wix';
 const fullTitle = path === '/' ? title : `${title} | ${site.name}`;
 const canonical = site.siteUrl + (path === '/' ? '/' : path);
 const image = site.siteUrl + ogImage;
