@@ -2,7 +2,6 @@
 import Base from '../../layouts/Base.astro';
 import { post } from '../../lib/pages/post.js';
 import { posts } from '../../lib/ui.js';
-const i = posts.findIndex((p) => p.slug === Astro.params.slug);
-if (i < 0) return new Response(null, { status: 404 });
+const i = posts.findIndex((p) => p.slug === 'feliz-ano-novo');
 ---
 <Base {...post(posts[i], i)} />
