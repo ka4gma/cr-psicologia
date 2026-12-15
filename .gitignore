@@ -6,3 +6,7 @@ _audit/
 .impeccable/mocks/
 .impeccable/*.log
 .impeccable/live/
+
+# Wix CLI (credenciais locais do projeto de teste)
+.env.local
+.wix/

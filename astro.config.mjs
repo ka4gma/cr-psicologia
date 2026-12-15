@@ -4,9 +4,22 @@ import { defineConfig } from 'astro/config';
 // Redirecionamentos 301: src/data/redirects.json (URLs antigas do Wix -> novas).
 import redirects from './src/data/redirects.json' with { type: 'json' };
 
+import react from '@astrojs/react';
+import wix from '@wix/astro';
+import wixPages from '@wix/astro-pages';
+import wixHostingAdapter from '@wix/astro-wix-hosting-adapter';
+
 export default defineConfig({
   site: 'https://carolinaramospsi.com',
   trailingSlash: 'never',
   build: { format: 'file' },
   redirects: Object.fromEntries(Object.entries(redirects).map(([from, to]) => [from, { status: 301, destination: to }])),
+  integrations: [react(), wix(), wixPages()],
+  adapter: wixHostingAdapter(),
+
+  image: {
+    domains: ['static.wixstatic.com'],
+  },
+
+  output: 'server',
 });
