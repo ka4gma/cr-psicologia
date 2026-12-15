@@ -1,6 +1,6 @@
-import { content, print } from '../components/ui.js';
-import { page } from '../components/layout.js';
-import { pageHero, ctaBand } from '../components/sections.js';
+import { content, print } from '../ui.js';
+import { page } from '../layout.js';
+import { pageHero, ctaBand } from '../sections.js';
 
 export function fotos() {
   const f = content.fotos;
@@ -26,7 +26,7 @@ ${ctaBand({ title: 'Quer conhecer o consultório?', text: 'Fale com a Carolina p
   return page({
     title: 'Fotos do consultório',
     desc: 'Fotos do consultório e do espaço destinado à psicoterapia, na Av. Washington Soares, em Fortaleza.',
-    path: '/fotos/',
+    path: '/fotos',
     body,
     lb: true,
   });

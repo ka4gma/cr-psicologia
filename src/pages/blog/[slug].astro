@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro';
+import { post } from '../../lib/pages/post.js';
+import { posts } from '../../lib/ui.js';
+export const prerender = true;
+export function getStaticPaths() {
+  return posts.map((p, i) => ({ params: { slug: p.slug }, props: { i } }));
+}
+const { i } = Astro.props;
+---
+<Base {...post(posts[i], i)} />

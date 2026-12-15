@@ -1,6 +1,6 @@
-import { site, esc, btnWa, carolinaPhoto } from '../components/ui.js';
-import { page } from '../components/layout.js';
-import { pageHero, formacaoList, experienciaBlocos, experienciaClinica, ctaBand, orgSchema } from '../components/sections.js';
+import { site, esc, btnWa, carolinaPhoto } from '../ui.js';
+import { page } from '../layout.js';
+import { pageHero, formacaoList, experienciaBlocos, experienciaClinica, ctaBand, orgSchema } from '../sections.js';
 
 export function sobre() {
   const body = `
@@ -48,7 +48,7 @@ ${ctaBand()}
   return page({
     title: 'Sobre mim: Psicóloga Carolina Ramos',
     desc: 'Formação, especializações e experiência da psicóloga Carolina Ramos (CRP 11/09406): especialista em Neuropsicologia (UNIFOR) e em TCC (CTC VEDA), com atuação em psicoterapia, grupos e avaliação neuropsicológica.',
-    path: '/sobre-mim/',
+    path: '/sobre-mim',
     body,
     schema: [orgSchema()],
   });

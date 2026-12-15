@@ -1,0 +1,6 @@
+---
+import Base from '../layouts/Base.astro';
+import { home } from '../lib/pages/home.js';
+export const prerender = true;
+---
+<Base {...home()} />

@@ -1,0 +1,6 @@
+---
+import Base from '../layouts/Base.astro';
+import { notFound } from '../lib/pages/contato.js';
+export const prerender = true;
+---
+<Base {...notFound()} />

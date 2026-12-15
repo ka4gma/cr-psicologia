@@ -1,0 +1,31 @@
+---
+// Metadados por página. Modo "own": a página entrega title, description, canonical, Open Graph,
+// Twitter Cards e JSON-LD. Modo "wix": só o que o Wix não gerencia (o painel do Wix é dono de
+// title/description/canonical/social em páginas principais; ver docs/WIX-HEADLESS.md).
+import { site } from '../lib/ui.js';
+const { title, desc, path, ogImage, noindex = false, schema = [] } = Astro.props;
+const mode = import.meta.env.PUBLIC_SEO_MODE || 'own';
+const fullTitle = path === '/' ? title : `${title} | ${site.name}`;
+const canonical = site.siteUrl + (path === '/' ? '/' : path);
+const image = site.siteUrl + ogImage;
+---
+{mode === 'own' && (
+  <>
+    <title>{fullTitle}</title>
+    <meta name="description" content={desc} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:image" content={image} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={desc} />
+    <meta name="twitter:image" content={image} />
+  </>
+)}
+{noindex && <meta name="robots" content="noindex" />}
+{schema.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}

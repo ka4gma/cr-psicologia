@@ -1,5 +1,5 @@
-import { page } from '../components/layout.js';
-import { pageHero, recortes, secaoMidia, ctaBand } from '../components/sections.js';
+import { page } from '../layout.js';
+import { pageHero, recortes, secaoMidia, ctaBand } from '../sections.js';
 
 export function entrevistas() {
   const body = `
@@ -19,7 +19,7 @@ ${ctaBand()}
   return page({
     title: 'Carolina na mídia: reportagens e entrevistas',
     desc: 'Participações da psicóloga Carolina Ramos em reportagens do Diário do Nordeste sobre saúde mental, autismo, comportamento e escola, e entrevistas anteriores ao jornal O Povo.',
-    path: '/entrevista/',
+    path: '/na-midia',
     body,
   });
 }

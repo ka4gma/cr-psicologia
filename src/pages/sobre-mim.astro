@@ -1,0 +1,6 @@
+---
+import Base from '../layouts/Base.astro';
+import { sobre } from '../lib/pages/sobre.js';
+export const prerender = true;
+---
+<Base {...sobre()} />

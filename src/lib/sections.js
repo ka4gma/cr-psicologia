@@ -57,7 +57,7 @@ ${content.areas
 export function areasDupla(ids) {
   const lista = ids.map((id) => content.areas.find((a) => a.id === id)).filter(Boolean);
   return `<ul class="areas dupla">
-${lista.map((a) => `    <li class="area"><h3>${esc(a.titulo)}</h3><div class="area-txt"><p>${esc(a.resumo)}</p><p><a class="link" href="/atuacao/#${a.id}">Saiba mais</a></p></div></li>`).join('\n')}
+${lista.map((a) => `    <li class="area"><h3>${esc(a.titulo)}</h3><div class="area-txt"><p>${esc(a.resumo)}</p><p><a class="link" href="/psicoterapia#${a.id}">Saiba mais</a></p></div></li>`).join('\n')}
   </ul>`;
 }
 
@@ -97,7 +97,7 @@ export function imprensaCards(lista = content.imprensa) {
     .join('\n    ');
 }
 
-/** Seção "Carolina na mídia" (Home e página /entrevista/). */
+/** Seção "Carolina na mídia" (Home e página /na-midia). */
 export function secaoMidia({ titulo = 'Carolina na mídia', h = 'h2', mais = true, intro = true } = {}) {
   return `<section class="midia-ed sec pano" id="midia" aria-labelledby="h-midia">
   <div class="wrap">
@@ -108,7 +108,7 @@ export function secaoMidia({ titulo = 'Carolina na mídia', h = 'h2', mais = tru
     <ul class="imprensa">
     ${imprensaCards()}
     </ul>
-    ${mais ? '<p class="mais"><a class="link" href="/entrevista/">Ver todas as participações</a></p>' : ''}
+    ${mais ? '<p class="mais"><a class="link" href="/na-midia">Ver todas as participações</a></p>' : ''}
   </div>
 </section>`;
 }
@@ -140,7 +140,7 @@ export function recortes() {
 export function postRows(list) {
   return list
     .map(
-      (p) => `<a class="post" href="${p.path}/"><time datetime="${p.date}">${formatDate(p.date)}</time><h3>${esc(p.title)}</h3><span class="ir">Ler ${icons.arrow}</span></a>`
+      (p) => `<a class="post" href="${p.path}"><time datetime="${p.date}">${formatDate(p.date)}</time><h3>${esc(p.title)}</h3><span class="ir">Ler ${icons.arrow}</span></a>`
     )
     .join('\n    ');
 }
@@ -178,7 +178,7 @@ export function mural() {
       <div class="col col-c">
         ${pr('corredor', 'm3', '-1deg')}
         <p class="resumo">Fotos do ambiente destinado à psicoterapia, na Av. Washington Soares, em Fortaleza.</p>
-        <a class="link" href="/fotos/">Ver todas as fotos</a>
+        <a class="link" href="/fotos">Ver todas as fotos</a>
       </div>
     </div>`;
 }
@@ -208,7 +208,7 @@ export const tramaAbordagem = `<section class="trama sec pano" id="abordagem" ar
       <div><span class="pin" aria-hidden="true"></span><h3>Comportamentos</h3><p>Olhar para o que se faz no dia a dia e, quando fizer sentido, construir outras formas de responder.</p></div>
     </div>
     <div class="trama-svg" id="trama-svg"><svg id="trama-tres" aria-hidden="true"></svg><span class="pin" aria-hidden="true"></span></div>
-    <p class="mais"><a class="link" href="/abordagem/">Conhecer a abordagem terapêutica</a></p>
+    <p class="mais"><a class="link" href="/abordagem">Conhecer a abordagem terapêutica</a></p>
   </div>
 </section>`;
 

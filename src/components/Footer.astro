@@ -1,0 +1,35 @@
+---
+import { site, icons, external, waUrl, mapsUrl, logoSeal } from '../lib/ui.js';
+const a = site.address;
+const ext = { target: '_blank', rel: 'noopener' };
+---
+<footer class="footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <Fragment set:html={logoSeal({ size: 150, cls: 'logo lg', lazy: true })} />
+        <p style="max-width:28ch;font-size:.98rem">Psicóloga {site.person}<br />{site.crp}</p>
+      </div>
+      <div>
+        <h3>Navegação</h3>
+        <ul>{site.footerNav.map((n) => <li><a href={n.href}>{n.label}</a></li>)}</ul>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <ul>
+          <li><a href={waUrl()} {...ext}>{site.phoneDisplay}</a></li>
+          <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
+          <li><a href={site.social.instagram} {...ext}>Instagram</a></li>
+          <li><a href={site.social.facebook} {...ext}>Facebook</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Endereço</h3>
+        <address>{a.street}<br />{a.room}<br />{a.building} · {a.district}<br />{a.city} – {a.stateName}<br /><a class="sub-link" href={mapsUrl} {...ext}>Ver no mapa</a></address>
+      </div>
+    </div>
+    <div class="legal"><span>© {new Date().getFullYear()} {site.name}. Todos os direitos reservados.</span><span>Atendimento presencial e online</span></div>
+  </div>
+</footer>
+<a class="ig" href={site.social.instagram} {...ext} aria-label={`Instagram ${site.social.instagramHandle} (abre em nova aba)`}><Fragment set:html={icons.ig} /></a>
+<a class="wa" href={waUrl()} {...ext} aria-label="Conversar pelo WhatsApp"><Fragment set:html={icons.wa} /></a>

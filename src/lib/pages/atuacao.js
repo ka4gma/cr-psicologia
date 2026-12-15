@@ -1,6 +1,6 @@
-import { esc, content } from '../components/ui.js';
-import { page } from '../components/layout.js';
-import { pageHero, areasRows, experienciaClinica, ctaBand } from '../components/sections.js';
+import { esc, content } from '../ui.js';
+import { page } from '../layout.js';
+import { pageHero, areasRows, experienciaClinica, ctaBand } from '../sections.js';
 
 export function atuacao() {
   const exp = (area) => esc(content.experiencia.find((e) => e.area === area).texto);
@@ -34,7 +34,7 @@ ${ctaBand()}
   return page({
     title: 'Psicoterapia e saúde mental: áreas de atuação',
     desc: 'Psicoterapia individual com base na Terapia Cognitivo-Comportamental, avaliação neuropsicológica, grupos, autismo e terapia ABA, psicomotricidade relacional. Atendimento presencial em Fortaleza e online.',
-    path: '/atuacao/',
+    path: '/psicoterapia',
     body,
   });
 }

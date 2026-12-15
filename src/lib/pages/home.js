@@ -1,6 +1,6 @@
-import { site, posts, esc, btnWa, carolinaPhoto } from '../components/ui.js';
-import { page } from '../components/layout.js';
-import { formacaoDestaque, postRows, ctaBand, muralCompacto, tramaAbordagem, secaoMidia, orgSchema } from '../components/sections.js';
+import { site, posts, esc, btnWa, carolinaPhoto } from '../ui.js';
+import { page } from '../layout.js';
+import { formacaoDestaque, postRows, ctaBand, muralCompacto, tramaAbordagem, secaoMidia, orgSchema } from '../sections.js';
 
 const perguntas = [
   'Como tenho lidado com o que sinto?',
@@ -26,7 +26,7 @@ export function home() {
       <p class="sub">Psicoterapia com escuta profissional e acolhimento, para quem quer cuidar da saúde mental e conhecer melhor a si mesmo. Presencial em Fortaleza e online.</p>
       <div class="acts">
         ${btnWa('fio', 'Falar pelo WhatsApp')}
-        <a class="link crp" href="/sobre-mim/">Conheça meu trabalho</a>
+        <a class="link crp" href="/sobre-mim">Conheça meu trabalho</a>
       </div>
     </div>
     <figure class="print retrato cai" style="--r0:-6deg">
@@ -44,7 +44,7 @@ export function home() {
     <div>
       <h2 id="h-imp">A importância da psicoterapia</h2>
       <p class="lead">A psicoterapia é um espaço de escuta profissional para olhar com cuidado para o que se sente, se pensa e se vive. Pessoas procuram terapia em momentos muito diferentes da vida.</p>
-      <p class="mais"><a class="link" href="/atuacao/">Conhecer o atendimento</a></p>
+      <p class="mais"><a class="link" href="/psicoterapia">Conhecer o atendimento</a></p>
     </div>
     <ol class="principios">
       <li><h3>Escuta profissional</h3><p>Um lugar para falar sobre o que pesa, com acolhimento e sigilo profissional.</p></li>
@@ -78,7 +78,7 @@ export function home() {
       <h2 id="h-neuro">Avaliação neuropsicológica</h2>
       <p class="lead">Um diagnóstico correto é o ponto de partida para o cuidado adequado. A avaliação neuropsicológica investiga funções como atenção, memória, linguagem e funções executivas, além de aspectos emocionais e comportamentais, com instrumentos padronizados e fundamentação científica.</p>
       <p class="assina">Realizada pela Carolina, especialista em Neuropsicologia pela Universidade de Fortaleza (UNIFOR).</p>
-      <div class="acts">${btnWa('fio', 'Conversar sobre a avaliação', 'Olá Carolina! Gostaria de mais informações sobre avaliação neuropsicológica.')} <a class="link" href="/atuacao/#avaliacao-neuropsicologica">Saber mais</a></div>
+      <div class="acts">${btnWa('fio', 'Conversar sobre a avaliação', 'Olá Carolina! Gostaria de mais informações sobre avaliação neuropsicológica.')} <a class="link" href="/psicoterapia#avaliacao-neuropsicologica">Saber mais</a></div>
     </div>
     <ol class="principios">
       <li><h3>Por que avaliar</h3><p>Muitos quadros têm sinais parecidos. A avaliação reúne entrevistas, testes e observação clínica para compreender cada caso com precisão e contribuir para um diagnóstico bem fundamentado.</p></li>
@@ -98,7 +98,7 @@ export function home() {
     </div>
     <div>
       ${formacaoDestaque(['Graduação em Psicologia', 'Especialista em Terapia Cognitivo-Comportamental', 'Especialista em Neuropsicologia'])}
-      <p class="mais"><a class="link" href="/sobre-mim/">Ver formação e experiência completas</a></p>
+      <p class="mais"><a class="link" href="/sobre-mim">Ver formação e experiência completas</a></p>
     </div>
   </div>
 </section>
@@ -123,7 +123,7 @@ ${secaoMidia()}
   <div class="wrap">
     <h2 id="h-espaco">Um consultório pensado para o acolhimento</h2>
     ${muralCompacto()}
-    <p class="mais"><a class="link" href="/fotos/">Ver todas as fotos</a></p>
+    <p class="mais"><a class="link" href="/fotos">Ver todas as fotos</a></p>
   </div>
 </section>
 
@@ -132,7 +132,7 @@ ${secaoMidia()}
   <div class="wrap">
     <div class="topo">
       <h2 id="h-blog">Conteúdos e artigos</h2>
-      <a class="link" style="color:var(--verde)" href="/blog/">Ver todos os artigos</a>
+      <a class="link" style="color:var(--verde)" href="/blog">Ver todos os artigos</a>
     </div>
     ${postRows(leituras)}
   </div>

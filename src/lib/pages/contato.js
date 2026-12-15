@@ -1,6 +1,6 @@
-import { site, esc, external, waUrl, mapsUrl, mapsEmbed, icons, btnWa, btnIg } from '../components/ui.js';
-import { page } from '../components/layout.js';
-import { pageHero, orgSchema } from '../components/sections.js';
+import { site, esc, external, waUrl, mapsUrl, mapsEmbed, icons, btnWa, btnIg } from '../ui.js';
+import { page } from '../layout.js';
+import { pageHero, orgSchema } from '../sections.js';
 
 export function contato() {
   const a = site.address;
@@ -57,7 +57,7 @@ ${pageHero({ title: 'Contato', lead: 'Atendemos online. Marque sua consulta.', c
   return page({
     title: 'Contato',
     desc: 'Fale com a psicóloga Carolina Ramos pelo WhatsApp (85) 98622-4394 ou e-mail. Consultório na Av. Washington Soares, 909, Fortaleza. Atendimento presencial e online.',
-    path: '/contato/',
+    path: '/contato',
     body,
     schema: [orgSchema()],
   });

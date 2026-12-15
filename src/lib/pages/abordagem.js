@@ -1,6 +1,6 @@
-import { posts, btnWa, esc, site } from '../components/ui.js';
-import { page } from '../components/layout.js';
-import { pageHero, ctaBand, postRows } from '../components/sections.js';
+import { posts, btnWa, esc, site } from '../ui.js';
+import { page } from '../layout.js';
+import { pageHero, ctaBand, postRows } from '../sections.js';
 
 export function abordagem() {
   const leitura = ['10-formas-para-diminuir-a-ansiedade', 'ansiedade-infantil'].map((k) => posts.find((p) => p.key === k)).filter(Boolean);
@@ -33,7 +33,7 @@ ${pageHero({ title: 'Abordagem terapêutica', lead: 'Psicoterapia com base na Te
         <li>Análise do Comportamento Aplicada (ABA) e Autismo.</li>
         <li>Pós-graduação em Psicomotricidade Relacional (CIAR).</li>
       </ul>
-      <p><a class="link" href="/sobre-mim/">Ver formação e experiência completas</a></p>
+      <p><a class="link" href="/sobre-mim">Ver formação e experiência completas</a></p>
     </div>
   </div>
 </section>
@@ -51,7 +51,7 @@ ${pageHero({ title: 'Abordagem terapêutica', lead: 'Psicoterapia com base na Te
 
 <section class="blog sec salvia" aria-labelledby="h-rel">
   <div class="wrap">
-    <div class="topo"><h2 id="h-rel">Para ler</h2><a class="link" href="/blog/">Ver todos os artigos</a></div>
+    <div class="topo"><h2 id="h-rel">Para ler</h2><a class="link" href="/blog">Ver todos os artigos</a></div>
     ${postRows(leitura)}
   </div>
 </section>
@@ -61,7 +61,7 @@ ${ctaBand()}
   return page({
     title: 'Abordagem terapêutica: Terapia Cognitivo-Comportamental',
     desc: 'A psicoterapia da psicóloga Carolina Ramos tem base na Terapia Cognitivo-Comportamental (TCC): psicoeducação, relaxamento e compreensão de pensamentos, emoções e comportamentos.',
-    path: '/abordagem/',
+    path: '/abordagem',
     body,
   });
 }

@@ -70,7 +70,7 @@
       ],
       "mais": {
         "label": "Conhecer a abordagem",
-        "href": "/abordagem/"
+        "href": "/abordagem"
       },
       "wa": "psicoterapia individual"
     },
@@ -85,7 +85,7 @@
       ],
       "mais": {
         "label": "Ver formação e experiência",
-        "href": "/sobre-mim/"
+        "href": "/sobre-mim"
       },
       "wa": "avaliação neuropsicológica"
     },
@@ -98,7 +98,7 @@
       ],
       "mais": {
         "label": "Ver experiência completa",
-        "href": "/sobre-mim/"
+        "href": "/sobre-mim"
       },
       "wa": "grupos"
     },
@@ -112,7 +112,7 @@
       ],
       "mais": {
         "label": "Ler o artigo sobre Terapia ABA",
-        "href": "/single-post/terapia-aba-em-fortaleza/"
+        "href": "/blog/terapia-aba-em-fortaleza"
       },
       "wa": "autismo e terapia ABA"
     },
@@ -126,7 +126,7 @@
       ],
       "mais": {
         "label": "Ver formação e experiência",
-        "href": "/sobre-mim/"
+        "href": "/sobre-mim"
       },
       "wa": "psicomotricidade relacional"
     },
@@ -140,7 +140,7 @@
       ],
       "mais": {
         "label": "Ver a página de psicologia infantil",
-        "href": "/psicologia-infantil/"
+        "href": "/psicologia-infantil"
       },
       "wa": "atendimento na infância e adolescência"
     },
@@ -154,7 +154,7 @@
       ],
       "mais": {
         "label": "Ler sobre limites e birra",
-        "href": "/single-post/2017/10/09/birra/"
+        "href": "/blog/birra"
       },
       "wa": "orientação de pais"
     }

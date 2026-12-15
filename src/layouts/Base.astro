@@ -1,0 +1,34 @@
+---
+import '../styles/fonts.css';
+import '../styles/site.css';
+import '../styles/pages.css';
+import Seo from '../components/Seo.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Lightbox from '../components/Lightbox.astro';
+import { site } from '../lib/ui.js';
+
+const { title, desc, path, body, schema = [], lb = false, ogImage = site.brand.photo, noindex = false, bodyAttrs = '' } = Astro.props;
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#2B3F33" />
+    <Seo {title} {desc} {path} {ogImage} {noindex} {schema} />
+    <link rel="icon" type="image/png" href={site.brand.favicon} />
+    <link rel="apple-touch-icon" href={site.brand.touchIcon} />
+    <link rel="preload" href="/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  </head>
+  <body>
+    <script is:inline>document.documentElement.classList.add('js')</script>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <Header current={path} />
+    <main id="conteudo"><Fragment set:html={body} /></main>
+    <Footer />
+    {lb && <Lightbox />}
+    <script>import "../scripts/site.js";</script>
+  </body>
+</html>

@@ -1,6 +1,6 @@
-import { posts, btnWa } from '../components/ui.js';
-import { page } from '../components/layout.js';
-import { pageHero, tramaFamilia, ctaBand, postRows } from '../components/sections.js';
+import { posts, btnWa } from '../ui.js';
+import { page } from '../layout.js';
+import { pageHero, tramaFamilia, ctaBand, postRows } from '../sections.js';
 
 export function infantil() {
   const rel = ['ansiedade-infantil', '_tdah', '2017_10_09_birra', 'punir-e-educar'].map((k) => posts.find((p) => p.key === k)).filter(Boolean);
@@ -60,7 +60,7 @@ ${tramaFamilia}
 
 <section class="blog sec salvia" aria-labelledby="h-rel">
   <div class="wrap">
-    <div class="topo"><h2 id="h-rel">Para ler em família</h2><a class="link" href="/blog/">Ver todos os artigos</a></div>
+    <div class="topo"><h2 id="h-rel">Para ler em família</h2><a class="link" href="/blog">Ver todos os artigos</a></div>
     ${postRows(rel)}
   </div>
 </section>
@@ -70,7 +70,7 @@ ${ctaBand({ msg: 'Olá Carolina! Gostaria de mais informações sobre atendiment
   return page({
     title: 'Psicologia infantil e adolescência',
     desc: 'Psicologia na infância e adolescência em Fortaleza: desenvolvimento infantil, Terapia Cognitivo-Comportamental, jogos lúdicos e participação da família e da escola.',
-    path: '/psicologia-infantil/',
+    path: '/psicologia-infantil',
     body,
   });
 }

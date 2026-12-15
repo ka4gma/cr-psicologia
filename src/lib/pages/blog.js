@@ -1,6 +1,6 @@
-import { posts, esc, icons, formatDate, excerptOf } from '../components/ui.js';
-import { page } from '../components/layout.js';
-import { pageHero, ctaBand } from '../components/sections.js';
+import { posts, esc, icons, formatDate, excerptOf } from '../ui.js';
+import { page } from '../layout.js';
+import { pageHero, ctaBand } from '../sections.js';
 
 const excerpt = (p) => excerptOf(p, 170);
 
@@ -15,7 +15,7 @@ export function blogIndex() {
       ${lista
         .map(
           (p) => `<article class="card-post">
-        <a href="${p.path}/">
+        <a href="${p.path}">
           ${p.cover ? `<div class="capa"><img src="/img/blog/${p.cover}.webp" alt="" loading="lazy"></div>` : ''}
           <div class="txt">
             <time datetime="${p.date}">${formatDate(p.date)}${p.minutes ? ` · ${p.minutes} min de leitura` : ''}</time>
@@ -46,7 +46,7 @@ ${ctaBand()}
   return page({
     title: 'Blog',
     desc: 'Artigos da psicóloga Carolina Ramos sobre ansiedade, autismo, TDAH, terapia ABA, birra, limites e educação dos filhos.',
-    path: '/blog/',
+    path: '/blog',
     body,
   });
 }

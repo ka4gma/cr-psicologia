@@ -26,27 +26,27 @@
   "nav": [
     {
       "label": "Sobre mim",
-      "href": "/sobre-mim/"
+      "href": "/sobre-mim"
     },
     {
       "label": "Psicoterapia",
-      "href": "/atuacao/"
+      "href": "/psicoterapia"
     },
     {
       "label": "Abordagem",
-      "href": "/abordagem/"
+      "href": "/abordagem"
     },
     {
       "label": "Na mídia",
-      "href": "/entrevista/"
+      "href": "/na-midia"
     },
     {
       "label": "Blog",
-      "href": "/blog/"
+      "href": "/blog"
     },
     {
       "label": "Contato",
-      "href": "/contato/"
+      "href": "/contato"
     }
   ],
   "brand": {
@@ -64,35 +64,35 @@
   "footerNav": [
     {
       "label": "Sobre mim",
-      "href": "/sobre-mim/"
+      "href": "/sobre-mim"
     },
     {
       "label": "Psicoterapia",
-      "href": "/atuacao/"
+      "href": "/psicoterapia"
     },
     {
       "label": "Abordagem",
-      "href": "/abordagem/"
+      "href": "/abordagem"
     },
     {
       "label": "Na mídia",
-      "href": "/entrevista/"
+      "href": "/na-midia"
     },
     {
       "label": "Blog",
-      "href": "/blog/"
+      "href": "/blog"
     },
     {
       "label": "Contato",
-      "href": "/contato/"
+      "href": "/contato"
     },
     {
       "label": "Fotos do consultório",
-      "href": "/fotos/"
+      "href": "/fotos"
     },
     {
       "label": "Psicologia infantil",
-      "href": "/psicologia-infantil/"
+      "href": "/psicologia-infantil"
     }
   ]
 }

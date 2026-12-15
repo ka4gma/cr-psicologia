@@ -1,0 +1,18 @@
+---
+import { site, esc, logoSeal, btn, waUrl } from '../lib/ui.js';
+const { current = '/' } = Astro.props;
+const items = site.nav.map((n) => ({ ...n, on: current === n.href || (n.href !== '/' && current.startsWith(n.href)) }));
+---
+<header class="header" id="topo">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label={`${site.name}, página inicial`}>
+      <Fragment set:html={logoSeal({ size: 48, cls: 'logo' })} />
+      <span><b>{site.name}</b><span>{site.person} · Psicóloga</span></span>
+    </a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu"><span class="bars"><i></i><i></i><i></i></span></button>
+    <nav class="nav" id="nav" aria-label="Principal">
+      {items.map((n) => <a class="nl" href={n.href} aria-current={n.on ? 'page' : undefined}>{n.label}</a>)}
+      <Fragment set:html={btn({ href: waUrl(), label: 'Entre em contato', variant: 'fio', wa: true })} />
+    </nav>
+  </div>
+</header>

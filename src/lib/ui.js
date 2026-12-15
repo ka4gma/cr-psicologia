@@ -1,9 +1,18 @@
 // Helpers e peças pequenas de interface reutilizadas em todas as páginas.
-import { readFileSync } from 'node:fs';
+import site from '../data/site.json';
+import content from '../data/content.json';
+import postsRaw from '../data/posts.json';
 
-export const site = JSON.parse(readFileSync(new URL('../data/site.json', import.meta.url), 'utf8'));
-export const content = JSON.parse(readFileSync(new URL('../data/content.json', import.meta.url), 'utf8'));
-export const posts = JSON.parse(readFileSync(new URL('../data/posts.json', import.meta.url), 'utf8'));
+export { site, content };
+
+/**
+ * Artigos. A URL nova é /blog/<slug> (sem barra final, sem /single-post/ e sem data).
+ * oldPath guarda a URL antiga do Wix, usada só no mapa de redirecionamentos 301.
+ */
+export const posts = postsRaw.map((p) => {
+  const slug = p.path.split('/').pop().replace(/^_/, '');
+  return { ...p, oldPath: p.path, slug, path: `/blog/${slug}` };
+});
 
 export const esc = (s = '') =>
   String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
