@@ -10,3 +10,4 @@ _audit/
 # Wix CLI (credenciais locais do projeto de teste)
 .env.local
 .wix/
+.astro/
