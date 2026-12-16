@@ -23,4 +23,5 @@ rows.forEach((r, i) => {
   md += `| ${i + 1} | \`${url}\` | ${esc(t)} (${t.length}) | ${esc(r.desc)} (${(r.desc || '').length}) | ${idx} |\n`;
 });
 writeFileSync(new URL('../docs/SEO-PAINEL-WIX.md', import.meta.url), md);
+writeFileSync(new URL('../docs/seo-painel.json', import.meta.url), JSON.stringify(rows.map((r) => { const url = r.path === '/404.html' ? '/404' : r.path; return { url, title: url === '/' ? r.title : `${r.title} | CR Psicologia e Saúde`, desc: r.desc || '', index: !r.noindex }; }), null, 1));
 console.log(rows.length, 'linhas');
