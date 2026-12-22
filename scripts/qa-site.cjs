@@ -18,14 +18,20 @@ const report = { base, routes: {}, redirects: {}, notFound: null, links: { check
   report.notFound = { status: nf.status, title: ((await nf.text()).match(/<title>([^<]*)/) || [])[1] };
   let br; for (const ch of ['msedge', 'chrome']) { try { br = await chromium.launch({ channel: ch }); break; } catch (e) {} }
   const seen = new Set();
-  for (const w of [1440, 390]) {
-    const ctx = await br.newContext({ viewport: { width: w, height: w > 800 ? 900 : 844 } });
-    const p = await ctx.newPage();
-    const errs = []; p.on('pageerror', (e) => errs.push(String(e).slice(0, 160))); p.on('console', (m) => m.type() === 'error' && errs.push('console: ' + m.text().slice(0, 160)));
-    p.on('response', (r) => { if (r.status() >= 400 && r.url().startsWith(base)) errs.push(`HTTP ${r.status()} ${r.url().replace(base, '')}`); });
-    for (const r of routes) {
-      errs.length = 0;
-      await p.goto(base + r, { waitUntil: 'networkidle' });
+  // Um contexto novo por página (visita isolada), 3 em paralelo.
+  // O Wix responde 429 após muitas requisições seguidas: nesse caso, repita só a parte afetada,
+  // depois de uma pausa, com LARGURAS=390 e ROTAS=/blog/ (sem barra inicial convertida pelo Git Bash).
+  const jobs = (process.env.LARGURAS || '1440,390').split(',').map(Number).flatMap((w) => routes.filter((r) => r.startsWith(process.env.ROTAS || '/')).map((r) => [w, r]));
+  await Promise.all([0, 1, 2].map(async () => {
+    while (jobs.length) {
+      const [w, r] = jobs.shift();
+      const ctx = await br.newContext({ viewport: { width: w, height: w > 800 ? 900 : 844 } });
+      const p = await ctx.newPage();
+      const errs = []; p.on('pageerror', (e) => errs.push(String(e).slice(0, 160))); p.on('console', (m) => m.type() === 'error' && errs.push('console: ' + m.text().slice(0, 160)));
+      p.on('response', (x) => { if (x.status() >= 400 && x.url().startsWith(base)) errs.push(`HTTP ${x.status()} ${x.url().replace(base, '')}`); });
+      await p.goto(base + r, { waitUntil: 'load', timeout: 20000 }).catch(() => report.issues.push(`${w}${r}: load > 20 s`));
+      // A telemetria do Wix pode manter a rede ativa: espera ociosa com teto, sem derrubar o teste.
+      await p.waitForLoadState('networkidle', { timeout: 4000 }).catch(() => {});
       const info = await p.evaluate(() => ({
         titles: document.querySelectorAll('title').length, descs: document.querySelectorAll('meta[name=description]').length,
         canon: [...document.querySelectorAll('link[rel=canonical]')].map((e) => e.href), robots: [...document.querySelectorAll('meta[name=robots]')].map((e) => e.content),
@@ -45,10 +51,10 @@ const report = { base, routes: {}, redirects: {}, notFound: null, links: { check
       if (info.ld.includes('INVÁLIDO')) report.issues.push(`${tag}: JSON-LD inválido`);
       if (errs.length) report.issues.push(`${tag}: erros ${JSON.stringify(errs)}`);
       if (w === 1440) { report.routes[r] = { status: report.routes[r], canon: info.canon[0], ld: info.ld, og: info.og, tw: info.tw, wixTags: info.wixTags, robots: info.robots }; info.links.forEach((l) => seen.add(l.split('#')[0])); }
+      await ctx.close();
     }
-    await ctx.close();
-  }
-  for (const l of seen) { const res = await fetch(base + l, { redirect: 'manual' }); report.links.checked++; if (res.status >= 300) report.links.broken.push(`${l} -> ${res.status}`); }
+  }));
+  await Promise.all([...seen].map(async (l) => { const res = await fetch(base + l, { redirect: 'manual' }); report.links.checked++; if (res.status >= 300) report.links.broken.push(`${l} -> ${res.status}`); }));
   await br.close();
   fs.writeFileSync(process.argv[3] || 'qa-site.json', JSON.stringify(report, null, 1));
   console.log(JSON.stringify({ issues: report.issues, linksVerificados: report.links.checked, linksComProblema: report.links.broken, naoEncontrada: report.notFound, redirects: Object.fromEntries(Object.entries(report.redirects).map(([k, v]) => [k, `${v.status} ${v.location}`])) }, null, 1));

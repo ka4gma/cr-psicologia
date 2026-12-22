@@ -10,7 +10,7 @@ import wixPages from '@wix/astro-pages';
 import wixHostingAdapter from '@wix/astro-wix-hosting-adapter';
 
 export default defineConfig({
-  site: 'https://carolinaramospsi.com',
+  site: 'https://www.carolinaramosneuropsi.com.br',
   trailingSlash: 'never',
   build: { format: 'file' },
   redirects: Object.fromEntries(Object.entries(redirects).map(([from, to]) => [from, { status: 301, destination: to }])),

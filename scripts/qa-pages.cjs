@@ -2,7 +2,7 @@ const {chromium}=require('C:/Projetos/fisio-jessica-redesign/node_modules/playwr
 const fs=require('fs');
 (async()=>{
  const sitemap=fs.readFileSync('dist/sitemap.xml','utf8');
- const urls=[...sitemap.matchAll(/<loc>https:\/\/www\.carolinaramospsi\.com([^<]*)<\/loc>/g)].map(m=>m[1]);
+ const urls=[...sitemap.matchAll(/<loc>https:\/\/www\.carolinaramosneuropsi\.com\.br([^<]*)<\/loc>/g)].map(m=>m[1]);
  let b;for(const ch of ['msedge','chrome']){try{b=await chromium.launch({channel:ch});break}catch(e){}}
  fs.mkdirSync('_audit/qa',{recursive:true});
  const widths=(process.argv[2]||'1440,390').split(',').map(Number);

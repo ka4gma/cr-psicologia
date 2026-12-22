@@ -59,4 +59,6 @@ Inclua um item em `src/data/content.json` → `imprensa`. Reportagem: `tipo "rep
 
 ## Domínio próprio
 
+Desde 22/12/2026 o domínio principal é `https://www.carolinaramosneuropsi.com.br` (Registro.br, servidores de nome `ns0.wixdns.net` e `ns1.wixdns.net`, hospedado no Wix). O antigo `carolinaramospsi.com` redireciona (301) enquanto continuar registrado e conectado ao Wix. O endereço usado no código fica em `src/data/site.json` (`siteUrl`) e em `astro.config.mjs` (`site`). O plano abaixo, para o GitHub Pages, é histórico.
+
 Migração para carolinaramospsi.com (CNAME, workflow manual, DNS da Carolina, HTTPS): ver [MIGRACAO-DOMINIO-CAROLINA.md](MIGRACAO-DOMINIO-CAROLINA.md).
